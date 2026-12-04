@@ -10,10 +10,10 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/abotyper",
             "created_at": "2024-12-05T05:11:42Z",
-            "updated_at": "2026-11-17T20:12:49Z",
-            "pushed_at": "2026-11-19T23:30:24Z",
+            "updated_at": "2026-11-28T13:11:01Z",
+            "pushed_at": "2026-11-30T14:23:36Z",
             "homepage": "https://nf-co.re/abotyper",
-            "size": 16620,
+            "size": 16624,
             "stargazers_count": 5,
             "watchers_count": 5,
             "language": "Nextflow",
@@ -26,7 +26,7 @@
             "forks_count": 2,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 2,
+            "open_issues_count": 0,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -35,9 +35,9 @@
             "topics": [],
             "visibility": "public",
             "forks": 2,
-            "open_issues": 2,
+            "open_issues": 0,
             "watchers": 5,
-            "default_branch": "dev",
+            "default_branch": "main",
             "temp_clone_token": "",
             "allow_squash_merge": true,
             "allow_merge_commit": true,
@@ -78,7 +78,7 @@
                 }
             },
             "network_count": 2,
-            "subscribers_count": 178,
+            "subscribers_count": 177,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -97,20 +97,23 @@
             "main_uses_ruleset": true,
             "dev_branch_exists": true,
             "dev_branch_protection_up_to_date": true,
-            "dev_branch_protection_status_checks": -1,
-            "dev_branch_protection_required_reviews": -1,
-            "dev_branch_protection_require_codeowner_review": -1,
-            "dev_branch_protection_require_non_stale_review": -1,
+            "dev_branch_protection_status_checks": [
+                "nf-core",
+                "pre-commit"
+            ],
+            "dev_branch_protection_required_reviews": 1,
+            "dev_branch_protection_require_codeowner_review": false,
+            "dev_branch_protection_require_non_stale_review": false,
             "dev_branch_protection_enforce_admins": -1,
             "dev_uses_ruleset": true,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 1,
+            "open_pr_count": 0,
             "repository_url": "https://github.com/nf-core/abotyper",
             "contributors": [
                 {
                     "name": "fmobegi",
-                    "count": 394,
+                    "count": 402,
                     "avatar_url": "https://avatars.githubusercontent.com/u/16131975?v=4"
                 },
                 {
@@ -139,20 +142,23 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/46594602?v=4"
                 }
             ],
-            "released_after_tools": false,
-            "head_sha": "a6ed63da946ae5d2d985116e972bdbdc2d9bf38b",
+            "released_after_tools": true,
+            "head_sha": "e79dfadf160d62e15f48a4c4836e1adeded08151",
             "last_release_is_head": false,
-            "last_release_vs_default_compare_url": "",
+            "last_release_vs_default_compare_url": "https://github.com/nf-core/abotyper/compare/e79dfadf160d62e15f48a4c4836e1adeded08151...aee78d1b6c12b9fa1070fb42dd9113715c34b966",
             "commits_to_dev": 30,
             "is_DSL2": true,
             "has_nf_test": true,
             "has_nf_test_dev": true,
             "main_nextflow_config_plugins": [
-                "nf-schema@2.1.1"
+                "nf-schema@2.7.3"
             ],
-            "main_nextflow_config_manifest": {},
+            "main_nextflow_config_manifest": {
+                "defaultBranch": "master",
+                "diagram": "docs/images/nf-core-abotyperv2-metro-map.svg"
+            },
             "main_uses_params_block": false,
-            "main_has_pr_comment_workflow": false,
+            "main_has_pr_comment_workflow": true,
             "dev_nextflow_config_plugins": [
                 "nf-schema@2.7.3"
             ],
@@ -164,9 +170,9 @@
             "dev_has_pr_comment_workflow": true,
             "releases": [
                 {
-                    "tag_name": "dev",
-                    "published_at": "2026-11-19T23:30:24Z",
-                    "tag_sha": "a6ed63da946ae5d2d985116e972bdbdc2d9bf38b",
+                    "tag_name": "1.0.0",
+                    "published_at": "2026-11-30T12:21:44Z",
+                    "tag_sha": "aee78d1b6c12b9fa1070fb42dd9113715c34b966",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -196,7 +202,44 @@
                     "nextflow_version": "!>=25.10.4",
                     "nf_core_version": "4.2.2",
                     "plugins": [
-                        "nf-schema@2.1.1"
+                        "nf-schema@2.7.3"
+                    ],
+                    "co2footprint_files": null
+                },
+                {
+                    "tag_name": "dev",
+                    "published_at": "2026-11-30T13:57:05Z",
+                    "tag_sha": "a4fbf402da324843151caaacc3f99b36079a2097",
+                    "has_schema": true,
+                    "doc_files": [
+                        "docs/output.md",
+                        "docs/usage.md"
+                    ],
+                    "components": {
+                        "modules": [
+                            "bcftools_norm",
+                            "bcftools_query",
+                            "bcftools_view",
+                            "cat_fastq",
+                            "clair3",
+                            "minimap2_align",
+                            "multiqc",
+                            "nanoplot",
+                            "samtools_coverage",
+                            "samtools_flagstat",
+                            "samtools_mpileup",
+                            "samtools_stats"
+                        ],
+                        "subworkflows": [
+                            "utils_nextflow_pipeline",
+                            "utils_nfcore_pipeline",
+                            "utils_nfschema_plugin"
+                        ]
+                    },
+                    "nextflow_version": "!>=25.10.4",
+                    "nf_core_version": "4.2.2",
+                    "plugins": [
+                        "nf-schema@2.7.3"
                     ],
                     "co2footprint_files": null
                 }
@@ -213,9 +256,9 @@
             "url": "https://api.github.com/repos/nf-core/airrflow",
             "created_at": "2018-12-04T11:39:05Z",
             "updated_at": "2026-11-12T19:44:14Z",
-            "pushed_at": "2026-11-19T15:10:32Z",
+            "pushed_at": "2026-12-02T00:18:43Z",
             "homepage": "https://nf-co.re/airrflow",
-            "size": 23212,
+            "size": 22973,
             "stargazers_count": 85,
             "watchers_count": 85,
             "language": "Nextflow",
@@ -228,7 +271,7 @@
             "forks_count": 59,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 48,
+            "open_issues_count": 46,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -243,7 +286,7 @@
             ],
             "visibility": "public",
             "forks": 59,
-            "open_issues": 48,
+            "open_issues": 46,
             "watchers": 85,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -314,7 +357,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 8,
+            "open_pr_count": 7,
             "repository_url": "https://github.com/nf-core/airrflow",
             "contributors": [
                 {
@@ -949,8 +992,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-19T15:10:31Z",
-                    "tag_sha": "64e04de57ff9d067b87fbd56fb981f4c2013f66d",
+                    "published_at": "2026-12-02T00:18:43Z",
+                    "tag_sha": "8d061288a361088b708140971d3a6bb9807ef8b1",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -1173,9 +1216,9 @@
             "url": "https://api.github.com/repos/nf-core/ampliseq",
             "created_at": "2018-09-26T15:24:54Z",
             "updated_at": "2026-11-12T17:37:36Z",
-            "pushed_at": "2026-11-25T08:57:38Z",
+            "pushed_at": "2026-12-02T12:53:12Z",
             "homepage": "https://nf-co.re/ampliseq",
-            "size": 26363,
+            "size": 26527,
             "stargazers_count": 265,
             "watchers_count": 265,
             "language": "Nextflow",
@@ -1185,7 +1228,7 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 160,
+            "forks_count": 159,
             "archived": false,
             "disabled": false,
             "open_issues_count": 20,
@@ -1213,7 +1256,7 @@
                 "taxonomic-profiling"
             ],
             "visibility": "public",
-            "forks": 160,
+            "forks": 159,
             "open_issues": 20,
             "watchers": 265,
             "default_branch": "master",
@@ -1256,7 +1299,7 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 160,
+            "network_count": 159,
             "subscribers_count": 150,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
@@ -1286,7 +1329,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 1,
+            "open_pr_count": 2,
             "repository_url": "https://github.com/nf-core/ampliseq",
             "contributors": [
                 {
@@ -2569,8 +2612,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-25T08:57:37Z",
-                    "tag_sha": "ca59490251b13e79f5212e0db1882d23d326d955",
+                    "published_at": "2026-12-02T12:53:12Z",
+                    "tag_sha": "1fd135124ab8eab6e81ff71742fa246d46cdee45",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -2633,12 +2676,12 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/atacseq",
             "created_at": "2018-11-05T17:49:32Z",
-            "updated_at": "2026-11-24T22:26:08Z",
+            "updated_at": "2026-12-02T08:41:48Z",
             "pushed_at": "2026-11-11T13:41:17Z",
             "homepage": "https://nf-co.re/atacseq",
             "size": 10626,
-            "stargazers_count": 236,
-            "watchers_count": 236,
+            "stargazers_count": 237,
+            "watchers_count": 237,
             "language": "Nextflow",
             "has_issues": true,
             "has_projects": false,
@@ -2646,10 +2689,10 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 145,
+            "forks_count": 146,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 70,
+            "open_issues_count": 71,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -2660,9 +2703,9 @@
                 "chromatin-accessibiity"
             ],
             "visibility": "public",
-            "forks": 145,
-            "open_issues": 70,
-            "watchers": 236,
+            "forks": 146,
+            "open_issues": 71,
+            "watchers": 237,
             "default_branch": "master",
             "temp_clone_token": "",
             "allow_squash_merge": false,
@@ -2703,7 +2746,7 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 145,
+            "network_count": 146,
             "subscribers_count": 148,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
@@ -2731,7 +2774,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 11,
+            "open_pr_count": 12,
             "repository_url": "https://github.com/nf-core/atacseq",
             "contributors": [
                 {
@@ -3206,9 +3249,9 @@
             "url": "https://api.github.com/repos/nf-core/bacass",
             "created_at": "2019-01-31T08:03:31Z",
             "updated_at": "2026-11-23T03:47:53Z",
-            "pushed_at": "2026-11-23T16:44:24Z",
+            "pushed_at": "2026-11-30T07:59:04Z",
             "homepage": "https://nf-co.re/bacass",
-            "size": 10827,
+            "size": 10864,
             "stargazers_count": 98,
             "watchers_count": 98,
             "language": "Nextflow",
@@ -3218,10 +3261,10 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 75,
+            "forks_count": 74,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 25,
+            "open_issues_count": 20,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -3238,8 +3281,8 @@
                 "nanopore-sequencing"
             ],
             "visibility": "public",
-            "forks": 75,
-            "open_issues": 25,
+            "forks": 74,
+            "open_issues": 20,
             "watchers": 98,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -3281,7 +3324,7 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 75,
+            "network_count": 74,
             "subscribers_count": 147,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
@@ -3310,7 +3353,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 5,
+            "open_pr_count": 0,
             "repository_url": "https://github.com/nf-core/bacass",
             "contributors": [
                 {
@@ -3457,7 +3500,7 @@
             "master_uses_params_block": false,
             "master_has_pr_comment_workflow": true,
             "dev_nextflow_config_plugins": [
-                "nf-schema@2.5.1"
+                "nf-schema@2.7.3"
             ],
             "dev_nextflow_config_manifest": {
                 "defaultBranch": "master",
@@ -3897,8 +3940,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-23T16:44:24Z",
-                    "tag_sha": "266ed685c53281bf7c816fcc7d644033b8daa100",
+                    "published_at": "2026-11-30T07:59:00Z",
+                    "tag_sha": "1ae99071e3dd3a09764699e84b75f501b53ae06c",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -3952,7 +3995,7 @@
                         ]
                     },
                     "nextflow_version": "!>=25.10.4",
-                    "nf_core_version": "4.1.0",
+                    "nf_core_version": "4.2.2",
                     "plugins": [
                         "nf-schema@2.5.1"
                     ],
@@ -3986,7 +4029,7 @@
             "forks_count": 2,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 2,
+            "open_issues_count": 12,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -4000,7 +4043,7 @@
             ],
             "visibility": "public",
             "forks": 2,
-            "open_issues": 2,
+            "open_issues": 12,
             "watchers": 8,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -4540,9 +4583,9 @@
             "url": "https://api.github.com/repos/nf-core/bamtofastq",
             "created_at": "2020-08-03T15:02:23Z",
             "updated_at": "2026-10-08T08:27:36Z",
-            "pushed_at": "2026-11-20T17:02:34Z",
+            "pushed_at": "2026-12-01T13:36:26Z",
             "homepage": "https://nf-co.re/bamtofastq",
-            "size": 163900,
+            "size": 163915,
             "stargazers_count": 32,
             "watchers_count": 32,
             "language": "Nextflow",
@@ -4555,7 +4598,7 @@
             "forks_count": 16,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 12,
+            "open_issues_count": 11,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -4568,7 +4611,7 @@
             ],
             "visibility": "public",
             "forks": 16,
-            "open_issues": 12,
+            "open_issues": 11,
             "watchers": 32,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -4640,7 +4683,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 3,
+            "open_pr_count": 2,
             "repository_url": "https://github.com/nf-core/bamtofastq",
             "contributors": [
                 {
@@ -4923,8 +4966,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-17T14:00:53Z",
-                    "tag_sha": "9ea48e790ff9a99847ffbd36de7986b4a6c93240",
+                    "published_at": "2026-11-27T08:50:07Z",
+                    "tag_sha": "7e6822804f944b05c85519f042043974bef422bc",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -5659,7 +5702,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/cellpainting",
             "created_at": "2025-05-02T15:10:21Z",
-            "updated_at": "2026-11-13T23:07:37Z",
+            "updated_at": "2026-11-28T13:11:05Z",
             "pushed_at": "2026-11-11T13:41:21Z",
             "homepage": "https://nf-co.re/cellpainting",
             "size": 62369,
@@ -5727,7 +5770,7 @@
                 }
             },
             "network_count": 14,
-            "subscribers_count": 179,
+            "subscribers_count": 175,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -5896,9 +5939,9 @@
             "url": "https://api.github.com/repos/nf-core/chipseq",
             "created_at": "2018-04-24T15:42:59Z",
             "updated_at": "2026-11-24T22:26:03Z",
-            "pushed_at": "2026-11-18T13:42:53Z",
+            "pushed_at": "2026-11-30T22:06:12Z",
             "homepage": "https://nf-co.re/chipseq",
-            "size": 17764,
+            "size": 17769,
             "stargazers_count": 248,
             "watchers_count": 248,
             "language": "Nextflow",
@@ -5911,7 +5954,7 @@
             "forks_count": 185,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 18,
+            "open_issues_count": 20,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -5926,7 +5969,7 @@
             ],
             "visibility": "public",
             "forks": 185,
-            "open_issues": 18,
+            "open_issues": 20,
             "watchers": 248,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -5995,7 +6038,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 2,
+            "open_pr_count": 3,
             "repository_url": "https://github.com/nf-core/chipseq",
             "contributors": [
                 {
@@ -6290,8 +6333,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-18T13:42:52Z",
-                    "tag_sha": "1fb705934a04fad5303421df62df8c8380f8c744",
+                    "published_at": "2026-11-30T22:06:12Z",
+                    "tag_sha": "c24e65539fa032281e0ffdefa3630861652e9072",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -6368,9 +6411,9 @@
             "url": "https://api.github.com/repos/nf-core/circdna",
             "created_at": "2021-11-02T09:45:33Z",
             "updated_at": "2026-10-07T13:24:59Z",
-            "pushed_at": "2026-11-11T13:41:25Z",
+            "pushed_at": "2026-11-30T18:30:35Z",
             "homepage": "https://nf-co.re/circdna",
-            "size": 193114,
+            "size": 193131,
             "stargazers_count": 35,
             "watchers_count": 35,
             "language": "Python",
@@ -6383,7 +6426,7 @@
             "forks_count": 18,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 9,
+            "open_issues_count": 10,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -6402,7 +6445,7 @@
             ],
             "visibility": "public",
             "forks": 18,
-            "open_issues": 9,
+            "open_issues": 10,
             "watchers": 35,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -6787,8 +6830,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-06-29T19:56:48Z",
-                    "tag_sha": "b0f57cde33898641d71d30c7ed949f546ba690a1",
+                    "published_at": "2026-11-30T18:30:35Z",
+                    "tag_sha": "b6bec0716a0f4149b62faa64517d69562a55a630",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -7658,9 +7701,9 @@
             "url": "https://api.github.com/repos/nf-core/createpanelrefs",
             "created_at": "2023-07-06T12:47:04Z",
             "updated_at": "2026-11-03T12:48:05Z",
-            "pushed_at": "2026-11-20T17:02:40Z",
+            "pushed_at": "2026-12-01T13:36:38Z",
             "homepage": "https://nf-co.re/createpanelrefs",
-            "size": 3721,
+            "size": 3457,
             "stargazers_count": 11,
             "watchers_count": 11,
             "language": "Nextflow",
@@ -7670,7 +7713,7 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 15,
+            "forks_count": 16,
             "archived": false,
             "disabled": false,
             "open_issues_count": 4,
@@ -7681,7 +7724,7 @@
             "pull_request_creation_policy": "all",
             "topics": [],
             "visibility": "public",
-            "forks": 15,
+            "forks": 16,
             "open_issues": 4,
             "watchers": 11,
             "default_branch": "main",
@@ -7724,7 +7767,7 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 15,
+            "network_count": 16,
             "subscribers_count": 151,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
@@ -7988,10 +8031,10 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/createtaxdb",
             "created_at": "2023-10-24T08:41:35Z",
-            "updated_at": "2026-10-08T08:14:02Z",
-            "pushed_at": "2026-11-21T18:09:25Z",
+            "updated_at": "2026-11-28T13:09:24Z",
+            "pushed_at": "2026-11-29T15:18:46Z",
             "homepage": "https://nf-co.re/createtaxdb",
-            "size": 8763,
+            "size": 8767,
             "stargazers_count": 22,
             "watchers_count": 22,
             "language": "Nextflow",
@@ -8004,7 +8047,7 @@
             "forks_count": 12,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 8,
+            "open_issues_count": 7,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -8020,7 +8063,7 @@
             ],
             "visibility": "public",
             "forks": 12,
-            "open_issues": 8,
+            "open_issues": 7,
             "watchers": 22,
             "default_branch": "main",
             "temp_clone_token": "",
@@ -8063,7 +8106,7 @@
                 }
             },
             "network_count": 12,
-            "subscribers_count": 162,
+            "subscribers_count": 160,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -8093,7 +8136,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 1,
+            "open_pr_count": 0,
             "repository_url": "https://github.com/nf-core/createtaxdb",
             "contributors": [
                 {
@@ -8479,8 +8522,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-21T18:02:10Z",
-                    "tag_sha": "e85b491ef7c035e07fccb7a619df11f74310c271",
+                    "published_at": "2026-11-29T15:18:42Z",
+                    "tag_sha": "61b58ae28473a3cc8c6acc713e40523384c0c3d7",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -10185,7 +10228,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/datasync",
             "created_at": "2024-02-26T10:30:52Z",
-            "updated_at": "2026-10-08T09:25:15Z",
+            "updated_at": "2026-11-28T13:09:46Z",
             "pushed_at": "2026-11-11T13:41:34Z",
             "homepage": "https://nf-co.re/datasync",
             "size": 1586,
@@ -10253,7 +10296,7 @@
                 }
             },
             "network_count": 7,
-            "subscribers_count": 166,
+            "subscribers_count": 163,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -10821,7 +10864,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/deepmodeloptim",
             "created_at": "2024-03-04T11:37:13Z",
-            "updated_at": "2026-10-16T16:45:42Z",
+            "updated_at": "2026-11-28T13:10:37Z",
             "pushed_at": "2026-11-11T13:41:33Z",
             "homepage": "https://nf-co.re/deepmodeloptim",
             "size": 4517,
@@ -10897,7 +10940,7 @@
                 }
             },
             "network_count": 14,
-            "subscribers_count": 168,
+            "subscribers_count": 165,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -11654,7 +11697,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/demo",
             "created_at": "2024-05-05T12:11:15Z",
-            "updated_at": "2026-10-07T12:40:52Z",
+            "updated_at": "2026-11-28T13:09:56Z",
             "pushed_at": "2026-11-11T13:41:45Z",
             "homepage": "https://nf-co.re/demo",
             "size": 1258,
@@ -11727,7 +11770,7 @@
                 }
             },
             "network_count": 28,
-            "subscribers_count": 173,
+            "subscribers_count": 169,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -11993,9 +12036,9 @@
             "url": "https://api.github.com/repos/nf-core/demultiplex",
             "created_at": "2020-03-05T15:48:10Z",
             "updated_at": "2026-10-10T03:25:21Z",
-            "pushed_at": "2026-11-12T14:20:25Z",
+            "pushed_at": "2026-11-26T14:46:18Z",
             "homepage": "https://nf-co.re/demultiplex",
-            "size": 15538,
+            "size": 15619,
             "stargazers_count": 61,
             "watchers_count": 61,
             "language": "Nextflow",
@@ -12008,7 +12051,7 @@
             "forks_count": 58,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 21,
+            "open_issues_count": 22,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -12023,7 +12066,7 @@
             ],
             "visibility": "public",
             "forks": 58,
-            "open_issues": 21,
+            "open_issues": 22,
             "watchers": 61,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -12096,7 +12139,7 @@
             "dev_uses_ruleset": true,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 3,
+            "open_pr_count": 4,
             "repository_url": "https://github.com/nf-core/demultiplex",
             "contributors": [
                 {
@@ -12932,8 +12975,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-12T13:24:50Z",
-                    "tag_sha": "09055fce3788ab320a6a704dba00cb8d6904ef3c",
+                    "published_at": "2026-11-26T14:11:28Z",
+                    "tag_sha": "b4b1b6df8852449936c3b03459f286bcccce935e",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -12954,7 +12997,7 @@
                             "mgikit_demultiplex",
                             "multiqc",
                             "multiqcsav",
-                            "samshee",
+                            "samplesheetparser_validate",
                             "seqtk_sample",
                             "sgdemux",
                             "untar"
@@ -13335,7 +13378,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/denovotranscript",
             "created_at": "2024-06-27T04:30:51Z",
-            "updated_at": "2026-10-28T21:25:13Z",
+            "updated_at": "2026-11-28T13:10:30Z",
             "pushed_at": "2026-11-11T13:41:32Z",
             "homepage": "https://nf-co.re/denovotranscript/",
             "size": 1756,
@@ -13407,7 +13450,7 @@
                 }
             },
             "network_count": 4,
-            "subscribers_count": 168,
+            "subscribers_count": 165,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -13690,7 +13733,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/detaxizer",
             "created_at": "2023-10-30T14:11:55Z",
-            "updated_at": "2026-10-26T11:42:34Z",
+            "updated_at": "2026-11-28T13:09:28Z",
             "pushed_at": "2026-11-11T13:41:22Z",
             "homepage": "https://nf-co.re/detaxizer",
             "size": 7691,
@@ -13773,7 +13816,7 @@
                 }
             },
             "network_count": 10,
-            "subscribers_count": 162,
+            "subscribers_count": 161,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -14335,9 +14378,9 @@
             "url": "https://api.github.com/repos/nf-core/differentialabundance",
             "created_at": "2022-10-12T08:49:25Z",
             "updated_at": "2026-11-20T21:35:15Z",
-            "pushed_at": "2026-11-24T13:02:49Z",
+            "pushed_at": "2026-11-27T16:33:07Z",
             "homepage": "https://nf-co.re/differentialabundance",
-            "size": 14181,
+            "size": 14212,
             "stargazers_count": 98,
             "watchers_count": 98,
             "language": "Nextflow",
@@ -14350,7 +14393,7 @@
             "forks_count": 69,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 104,
+            "open_issues_count": 109,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -14370,7 +14413,7 @@
             ],
             "visibility": "public",
             "forks": 69,
-            "open_issues": 104,
+            "open_issues": 109,
             "watchers": 98,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -14441,7 +14484,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 14,
+            "open_pr_count": 18,
             "repository_url": "https://github.com/nf-core/differentialabundance",
             "contributors": [
                 {
@@ -15008,10 +15051,10 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/diseasemodulediscovery",
             "created_at": "2023-08-29T10:07:28Z",
-            "updated_at": "2026-11-17T16:19:09Z",
-            "pushed_at": "2026-11-25T17:51:09Z",
+            "updated_at": "2026-11-28T13:10:06Z",
+            "pushed_at": "2026-12-01T15:37:22Z",
             "homepage": "https://nf-co.re/diseasemodulediscovery",
-            "size": 17996,
+            "size": 18252,
             "stargazers_count": 6,
             "watchers_count": 6,
             "language": "Nextflow",
@@ -15024,7 +15067,7 @@
             "forks_count": 6,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 50,
+            "open_issues_count": 51,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -15047,7 +15090,7 @@
             ],
             "visibility": "public",
             "forks": 6,
-            "open_issues": 50,
+            "open_issues": 51,
             "watchers": 6,
             "default_branch": "dev",
             "temp_clone_token": "",
@@ -15090,7 +15133,7 @@
                 }
             },
             "network_count": 6,
-            "subscribers_count": 188,
+            "subscribers_count": 187,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -15128,7 +15171,7 @@
             "contributors": [
                 {
                     "name": "JohannesKersting",
-                    "count": 523,
+                    "count": 538,
                     "avatar_url": "https://avatars.githubusercontent.com/u/66471005?v=4"
                 },
                 {
@@ -15188,7 +15231,7 @@
                 }
             ],
             "released_after_tools": false,
-            "head_sha": "6f6349c5d09f38f408e02419ca7c5f62becc04e6",
+            "head_sha": "76135b5762a2ebabf7d9aa5ec356dcf1ac2dd7d4",
             "last_release_is_head": false,
             "last_release_vs_default_compare_url": "",
             "commits_to_dev": 30,
@@ -15215,8 +15258,8 @@
             "releases": [
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-25T17:35:11Z",
-                    "tag_sha": "6f6349c5d09f38f408e02419ca7c5f62becc04e6",
+                    "published_at": "2026-12-01T15:37:17Z",
+                    "tag_sha": "76135b5762a2ebabf7d9aa5ec356dcf1ac2dd7d4",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -15252,7 +15295,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/drop",
             "created_at": "2024-04-09T07:46:40Z",
-            "updated_at": "2026-10-07T09:41:15Z",
+            "updated_at": "2026-11-28T13:11:03Z",
             "pushed_at": "2026-11-11T13:41:33Z",
             "homepage": "https://nf-co.re/drop",
             "size": 2394,
@@ -15320,7 +15363,7 @@
                 }
             },
             "network_count": 10,
-            "subscribers_count": 179,
+            "subscribers_count": 175,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -16099,12 +16142,12 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/eager",
             "created_at": "2018-06-03T15:52:24Z",
-            "updated_at": "2026-11-10T22:14:47Z",
-            "pushed_at": "2026-11-20T11:20:17Z",
+            "updated_at": "2026-12-01T06:47:37Z",
+            "pushed_at": "2026-12-02T13:09:01Z",
             "homepage": "https://nf-co.re/eager",
             "size": 68956,
-            "stargazers_count": 216,
-            "watchers_count": 216,
+            "stargazers_count": 217,
+            "watchers_count": 217,
             "language": "Nextflow",
             "has_issues": true,
             "has_projects": false,
@@ -16112,10 +16155,10 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 90,
+            "forks_count": 91,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 65,
+            "open_issues_count": 86,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -16131,9 +16174,9 @@
                 "population-genetics"
             ],
             "visibility": "public",
-            "forks": 90,
-            "open_issues": 65,
-            "watchers": 216,
+            "forks": 91,
+            "open_issues": 86,
+            "watchers": 217,
             "default_branch": "master",
             "temp_clone_token": "",
             "allow_squash_merge": false,
@@ -16174,8 +16217,8 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 90,
-            "subscribers_count": 159,
+            "network_count": 91,
+            "subscribers_count": 157,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -16205,7 +16248,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 7,
+            "open_pr_count": 20,
             "repository_url": "https://github.com/nf-core/eager",
             "contributors": [
                 {
@@ -16683,8 +16726,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-20T09:50:08Z",
-                    "tag_sha": "a25f2721f90c3db03586e741f298eea4a40c85b5",
+                    "published_at": "2026-12-02T13:08:57Z",
+                    "tag_sha": "08cf18e4c38eb2a0a4d67963e00f21d78be8b5ab",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -16792,9 +16835,9 @@
             "url": "https://api.github.com/repos/nf-core/epigenomesegmentation",
             "created_at": "2026-04-27T07:34:26Z",
             "updated_at": "2026-10-08T09:29:27Z",
-            "pushed_at": "2026-11-17T21:15:41Z",
+            "pushed_at": "2026-12-01T13:28:52Z",
             "homepage": "https://nf-co.re/epigenomesegmentation",
-            "size": 131187,
+            "size": 131305,
             "stargazers_count": 1,
             "watchers_count": 1,
             "language": "Makefile",
@@ -16910,10 +16953,10 @@
                 }
             ],
             "released_after_tools": false,
-            "head_sha": "09de6dca60075683afadd6b93abb5693bc44bba8",
+            "head_sha": "5227fd5ca30d0b6a89aa3c5743b4c5bea0798cc4",
             "last_release_is_head": false,
             "last_release_vs_default_compare_url": "",
-            "commits_to_dev": 21,
+            "commits_to_dev": 27,
             "is_DSL2": true,
             "has_nf_test": true,
             "has_nf_test_dev": true,
@@ -16936,8 +16979,8 @@
             "releases": [
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-10-08T09:29:21Z",
-                    "tag_sha": "09de6dca60075683afadd6b93abb5693bc44bba8",
+                    "published_at": "2026-12-01T13:28:18Z",
+                    "tag_sha": "5227fd5ca30d0b6a89aa3c5743b4c5bea0798cc4",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -17530,7 +17573,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/evexplorer",
             "created_at": "2025-01-20T10:52:46Z",
-            "updated_at": "2026-10-07T13:23:05Z",
+            "updated_at": "2026-11-28T13:11:09Z",
             "pushed_at": "2026-10-07T13:23:04Z",
             "homepage": "https://nf-co.re/evexplorer",
             "size": 1815,
@@ -17601,7 +17644,7 @@
                 }
             },
             "network_count": 3,
-            "subscribers_count": 189,
+            "subscribers_count": 186,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -17870,7 +17913,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/fastqrepair",
             "created_at": "2024-09-06T16:54:32Z",
-            "updated_at": "2026-10-23T09:12:50Z",
+            "updated_at": "2026-11-28T13:10:39Z",
             "pushed_at": "2026-11-15T18:10:35Z",
             "homepage": "https://nf-co.re/fastqrepair",
             "size": 6273,
@@ -17949,7 +17992,7 @@
                 }
             },
             "network_count": 6,
-            "subscribers_count": 167,
+            "subscribers_count": 165,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -18496,9 +18539,9 @@
             "url": "https://api.github.com/repos/nf-core/fetchngs",
             "created_at": "2021-06-03T09:26:41Z",
             "updated_at": "2026-11-14T16:10:49Z",
-            "pushed_at": "2026-11-19T13:06:22Z",
+            "pushed_at": "2026-12-02T14:00:10Z",
             "homepage": "https://nf-co.re/fetchngs",
-            "size": 5153,
+            "size": 5193,
             "stargazers_count": 201,
             "watchers_count": 201,
             "language": "Nextflow",
@@ -18511,7 +18554,7 @@
             "forks_count": 96,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 51,
+            "open_issues_count": 47,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -18528,7 +18571,7 @@
             ],
             "visibility": "public",
             "forks": 96,
-            "open_issues": 51,
+            "open_issues": 47,
             "watchers": 201,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -18601,7 +18644,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 8,
+            "open_pr_count": 9,
             "repository_url": "https://github.com/nf-core/fetchngs",
             "contributors": [
                 {
@@ -19068,8 +19111,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-19T13:06:21Z",
-                    "tag_sha": "e43b3e258462e971f5177ac2a6fd7ba361cf5aa0",
+                    "published_at": "2026-12-02T14:00:09Z",
+                    "tag_sha": "bbfe403148de3bba9ca6cbb5d29a6b04bdc03151",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -19349,9 +19392,9 @@
             "url": "https://api.github.com/repos/nf-core/funcscan",
             "created_at": "2021-12-13T10:35:54Z",
             "updated_at": "2026-11-10T09:22:16Z",
-            "pushed_at": "2026-11-15T16:09:49Z",
+            "pushed_at": "2026-11-30T17:37:38Z",
             "homepage": "https://nf-co.re/funcscan",
-            "size": 35568,
+            "size": 36278,
             "stargazers_count": 119,
             "watchers_count": 119,
             "language": "Nextflow",
@@ -19364,7 +19407,7 @@
             "forks_count": 42,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 24,
+            "open_issues_count": 23,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -19389,7 +19432,7 @@
             ],
             "visibility": "public",
             "forks": 42,
-            "open_issues": 24,
+            "open_issues": 23,
             "watchers": 119,
             "default_branch": "main",
             "temp_clone_token": "",
@@ -19462,7 +19505,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 5,
+            "open_pr_count": 4,
             "repository_url": "https://github.com/nf-core/funcscan",
             "contributors": [
                 {
@@ -20729,9 +20772,9 @@
             "url": "https://api.github.com/repos/nf-core/genomeannotation",
             "created_at": "2026-11-11T14:31:18Z",
             "updated_at": "2026-11-18T10:04:21Z",
-            "pushed_at": "2026-11-18T10:02:09Z",
+            "pushed_at": "2026-11-30T07:25:40Z",
             "homepage": null,
-            "size": 2818,
+            "size": 2820,
             "stargazers_count": 0,
             "watchers_count": 0,
             "language": "Nextflow",
@@ -20744,7 +20787,7 @@
             "forks_count": 1,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 0,
+            "open_issues_count": 1,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -20753,7 +20796,7 @@
             "topics": [],
             "visibility": "public",
             "forks": 1,
-            "open_issues": 0,
+            "open_issues": 1,
             "watchers": 0,
             "default_branch": "dev",
             "temp_clone_token": "",
@@ -20830,7 +20873,7 @@
                 "workflow",
                 "pipeline"
             ],
-            "open_pr_count": 0,
+            "open_pr_count": 1,
             "repository_url": "https://github.com/nf-core/genomeannotation",
             "contributors": [
                 {
@@ -21090,10 +21133,10 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 24,
+            "forks_count": 25,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 16,
+            "open_issues_count": 17,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -21103,8 +21146,8 @@
                 "genome-assembly"
             ],
             "visibility": "public",
-            "forks": 24,
-            "open_issues": 16,
+            "forks": 25,
+            "open_issues": 17,
             "watchers": 36,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -21146,7 +21189,7 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 24,
+            "network_count": 25,
             "subscribers_count": 152,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
@@ -21175,7 +21218,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 4,
+            "open_pr_count": 5,
             "repository_url": "https://github.com/nf-core/genomeassembler",
             "contributors": [
                 {
@@ -21575,12 +21618,12 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/genomeqc",
             "created_at": "2024-09-25T13:21:38Z",
-            "updated_at": "2026-10-08T09:30:38Z",
+            "updated_at": "2026-11-30T01:39:06Z",
             "pushed_at": "2026-11-11T13:41:39Z",
             "homepage": "https://nf-co.re/genomeqc",
             "size": 9406,
-            "stargazers_count": 26,
-            "watchers_count": 26,
+            "stargazers_count": 27,
+            "watchers_count": 27,
             "language": "Nextflow",
             "has_issues": true,
             "has_projects": false,
@@ -21606,7 +21649,7 @@
             "visibility": "public",
             "forks": 24,
             "open_issues": 30,
-            "watchers": 26,
+            "watchers": 27,
             "default_branch": "main",
             "temp_clone_token": "",
             "allow_squash_merge": true,
@@ -21956,7 +21999,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/genomeskim",
             "created_at": "2022-08-09T10:36:07Z",
-            "updated_at": "2026-10-15T20:13:21Z",
+            "updated_at": "2026-11-28T13:11:35Z",
             "pushed_at": "2026-10-07T12:55:15Z",
             "homepage": "https://nf-co.re/genomeskim",
             "size": 2714,
@@ -22030,7 +22073,7 @@
                 }
             },
             "network_count": 3,
-            "subscribers_count": 158,
+            "subscribers_count": 157,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -22117,9 +22160,9 @@
             "url": "https://api.github.com/repos/nf-core/genomicrelatedness",
             "created_at": "2026-01-23T09:32:54Z",
             "updated_at": "2026-11-11T17:02:55Z",
-            "pushed_at": "2026-11-25T14:25:57Z",
+            "pushed_at": "2026-11-30T07:18:13Z",
             "homepage": "",
-            "size": 2096,
+            "size": 2098,
             "stargazers_count": 2,
             "watchers_count": 2,
             "language": "Nextflow",
@@ -23154,9 +23197,9 @@
             "url": "https://api.github.com/repos/nf-core/hic",
             "created_at": "2019-04-09T14:29:19Z",
             "updated_at": "2026-11-08T23:35:45Z",
-            "pushed_at": "2026-11-25T21:14:50Z",
+            "pushed_at": "2026-11-27T08:44:17Z",
             "homepage": "https://nf-co.re/hic",
-            "size": 4802,
+            "size": 4816,
             "stargazers_count": 115,
             "watchers_count": 115,
             "language": "Nextflow",
@@ -23169,7 +23212,7 @@
             "forks_count": 72,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 45,
+            "open_issues_count": 43,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -23181,7 +23224,7 @@
             ],
             "visibility": "public",
             "forks": 72,
-            "open_issues": 45,
+            "open_issues": 43,
             "watchers": 115,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -23254,13 +23297,33 @@
             "dev_uses_ruleset": true,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 1,
+            "open_pr_count": 0,
             "repository_url": "https://github.com/nf-core/hic",
             "contributors": [
                 {
                     "name": "nservant",
-                    "count": 300,
+                    "count": 368,
                     "avatar_url": "https://avatars.githubusercontent.com/u/10778219?v=4"
+                },
+                {
+                    "name": "Thibault-Poinsignon",
+                    "count": 71,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/73347912?v=4"
+                },
+                {
+                    "name": "maxulysse",
+                    "count": 60,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/1019628?v=4"
+                },
+                {
+                    "name": "Deriverx2",
+                    "count": 30,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/117281795?v=4"
+                },
+                {
+                    "name": "edmundmiller",
+                    "count": 25,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/20095261?v=4"
                 },
                 {
                     "name": "ewels",
@@ -23268,14 +23331,24 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/465550?v=4"
                 },
                 {
-                    "name": "maxulysse",
-                    "count": 16,
-                    "avatar_url": "https://avatars.githubusercontent.com/u/1019628?v=4"
+                    "name": "adamrtalbot",
+                    "count": 15,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/12817534?v=4"
                 },
                 {
-                    "name": "adamrtalbot",
-                    "count": 12,
-                    "avatar_url": "https://avatars.githubusercontent.com/u/12817534?v=4"
+                    "name": "birkiy",
+                    "count": 8,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/61295794?v=4"
+                },
+                {
+                    "name": "samuelruizperez",
+                    "count": 7,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/67360343?v=4"
+                },
+                {
+                    "name": "mashehu",
+                    "count": 4,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/6169021?v=4"
                 },
                 {
                     "name": "apeltzer",
@@ -23283,19 +23356,24 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/2359510?v=4"
                 },
                 {
-                    "name": "edmundmiller",
-                    "count": 2,
-                    "avatar_url": "https://avatars.githubusercontent.com/u/20095261?v=4"
-                },
-                {
-                    "name": "mashehu",
-                    "count": 2,
-                    "avatar_url": "https://avatars.githubusercontent.com/u/6169021?v=4"
-                },
-                {
                     "name": "robomics",
                     "count": 2,
                     "avatar_url": "https://avatars.githubusercontent.com/u/71787608?v=4"
+                },
+                {
+                    "name": "iacancino",
+                    "count": 1,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/108347775?v=4"
+                },
+                {
+                    "name": "ChristopherBarrington",
+                    "count": 1,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/7288036?v=4"
+                },
+                {
+                    "name": "drpatelh",
+                    "count": 1,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/23529759?v=4"
                 },
                 {
                     "name": "jzohren",
@@ -23308,21 +23386,30 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/15126788?v=4"
                 },
                 {
+                    "name": "odessiarose",
+                    "count": 1,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/321957247?v=4"
+                },
+                {
                     "name": "plarosa",
                     "count": 1,
                     "avatar_url": "https://avatars.githubusercontent.com/u/38921367?v=4"
                 }
             ],
-            "released_after_tools": false,
-            "head_sha": "8c4018a15beca6729c1f4af8eeab07d1c84e8e35",
-            "last_release_is_head": false,
-            "last_release_vs_default_compare_url": "https://github.com/nf-core/hic/compare/8c4018a15beca6729c1f4af8eeab07d1c84e8e35...fe4ac656317d24c37e81e7940a526ed9ea812f8e",
+            "released_after_tools": true,
+            "head_sha": "bfbe1eabb3f63127fc5de84740baace95394bf8c",
+            "last_release_is_head": true,
+            "last_release_vs_default_compare_url": "https://github.com/nf-core/hic/compare/bfbe1eabb3f63127fc5de84740baace95394bf8c...bfbe1eabb3f63127fc5de84740baace95394bf8c",
             "commits_to_dev": 30,
             "is_DSL2": true,
-            "has_nf_test": false,
+            "has_nf_test": true,
             "has_nf_test_dev": true,
-            "master_nextflow_config_plugins": [],
-            "master_nextflow_config_manifest": {},
+            "master_nextflow_config_plugins": [
+                "nf-schema@2.7.3"
+            ],
+            "master_nextflow_config_manifest": {
+                "defaultBranch": "master"
+            },
             "master_uses_params_block": false,
             "master_has_pr_comment_workflow": true,
             "dev_nextflow_config_plugins": [
@@ -23335,129 +23422,9 @@
             "dev_has_pr_comment_workflow": true,
             "releases": [
                 {
-                    "tag_name": "2.1.0",
-                    "published_at": "2023-06-01T13:44:15Z",
-                    "tag_sha": "fe4ac656317d24c37e81e7940a526ed9ea812f8e",
-                    "has_schema": true,
-                    "doc_files": [
-                        "docs/output.md",
-                        "docs/usage.md"
-                    ],
-                    "components": {
-                        "modules": [
-                            "bowtie2_align",
-                            "bowtie2_build",
-                            "cooler_balance",
-                            "cooler_cload",
-                            "cooler_dump",
-                            "cooler_makebins",
-                            "cooler_zoomify",
-                            "custom_dumpsoftwareversions",
-                            "custom_getchromsizes",
-                            "fastqc"
-                        ],
-                        "subworkflows": []
-                    },
-                    "nextflow_version": "!>=22.10.1",
-                    "nf_core_version": null
-                },
-                {
-                    "tag_name": "2.0.0",
-                    "published_at": "2023-01-21T11:45:05Z",
-                    "tag_sha": "b4d89cfacf97a5835fba804887cf0fc7e0449e8d",
-                    "has_schema": true,
-                    "doc_files": [
-                        "docs/output.md",
-                        "docs/usage.md"
-                    ],
-                    "components": {
-                        "modules": [
-                            "bowtie2_align",
-                            "bowtie2_build",
-                            "cooler_balance",
-                            "cooler_cload",
-                            "cooler_dump",
-                            "cooler_makebins",
-                            "cooler_zoomify",
-                            "custom_dumpsoftwareversions",
-                            "custom_getchromsizes",
-                            "fastqc"
-                        ],
-                        "subworkflows": []
-                    },
-                    "nextflow_version": "!>=22.10.1",
-                    "nf_core_version": null
-                },
-                {
-                    "tag_name": "1.3.0",
-                    "published_at": "2021-05-25T08:28:06Z",
-                    "tag_sha": "ac74763a91961ef7b274a651608c76be05be15e4",
-                    "has_schema": true,
-                    "doc_files": [
-                        "docs/output.md",
-                        "docs/usage.md"
-                    ],
-                    "nextflow_version": ">=20.04.0"
-                },
-                {
-                    "tag_name": "1.2.2",
-                    "published_at": "2020-09-03T08:07:23Z",
-                    "tag_sha": "52e5f048a66541a4d33d4b721ff4a0a05ba1745e",
-                    "has_schema": true,
-                    "doc_files": [
-                        "docs/output.md",
-                        "docs/usage.md"
-                    ],
-                    "nextflow_version": ">=19.10.0"
-                },
-                {
-                    "tag_name": "1.2.1",
-                    "published_at": "2020-07-09T13:37:53Z",
-                    "tag_sha": "ae2352c5b864a5e11d1220137d631a7c98b9ad14",
-                    "has_schema": false,
-                    "doc_files": [
-                        "docs/output.md",
-                        "docs/usage.md"
-                    ],
-                    "nextflow_version": ">=19.10.0"
-                },
-                {
-                    "tag_name": "1.2.0",
-                    "published_at": "2020-07-09T06:54:37Z",
-                    "tag_sha": "b84069e1f2f1d51414341a992200c339cdce711b",
-                    "has_schema": false,
-                    "doc_files": [
-                        "docs/output.md",
-                        "docs/usage.md"
-                    ],
-                    "nextflow_version": ">=19.10.0"
-                },
-                {
-                    "tag_name": "1.1.0",
-                    "published_at": "2019-10-23T12:19:03Z",
-                    "tag_sha": "481964d91cd3c4ab1d4b3afcba0f8a639911d97e",
-                    "has_schema": false,
-                    "doc_files": [
-                        "docs/output.md",
-                        "docs/usage.md"
-                    ],
-                    "nextflow_version": ">=19.04.0"
-                },
-                {
-                    "tag_name": "1.0.0",
-                    "published_at": "2019-05-06T17:02:29Z",
-                    "tag_sha": "f7a827eeda4e5b8fd30f1724d1ae1f21ec65b3dd",
-                    "has_schema": false,
-                    "doc_files": [
-                        "docs/output.md",
-                        "docs/usage.md"
-                    ],
-                    "nextflow_version": ">=0.32.0"
-                },
-                {
-                    "tag_name": "dev",
-                    "published_at": "2026-11-25T21:14:49Z",
-                    "tag_sha": "9005ca2070a644cbb882097104179259f26b3e61",
+                    "tag_name": "3.0.0",
+                    "published_at": "2026-11-27T08:44:18Z",
+                    "tag_sha": "bfbe1eabb3f63127fc5de84740baace95394bf8c",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -23500,7 +23467,202 @@
                     },
                     "nextflow_version": "!>=25.10.4",
                     "nf_core_version": "4.2.2",
+                    "plugins": [
+                        "nf-schema@2.7.3"
+                    ],
+                    "co2footprint_files": null
+                },
+                {
+                    "tag_name": "2.1.0",
+                    "published_at": "2023-06-01T13:44:15Z",
+                    "tag_sha": "fe4ac656317d24c37e81e7940a526ed9ea812f8e",
+                    "has_schema": true,
+                    "doc_files": [
+                        "docs/output.md",
+                        "docs/usage.md"
+                    ],
+                    "components": {
+                        "modules": [
+                            "bowtie2_align",
+                            "bowtie2_build",
+                            "cooler_balance",
+                            "cooler_cload",
+                            "cooler_dump",
+                            "cooler_makebins",
+                            "cooler_zoomify",
+                            "custom_dumpsoftwareversions",
+                            "custom_getchromsizes",
+                            "fastqc"
+                        ],
+                        "subworkflows": []
+                    },
+                    "nextflow_version": "!>=22.10.1",
+                    "nf_core_version": null,
                     "plugins": [],
+                    "co2footprint_files": null
+                },
+                {
+                    "tag_name": "2.0.0",
+                    "published_at": "2023-01-21T11:45:05Z",
+                    "tag_sha": "b4d89cfacf97a5835fba804887cf0fc7e0449e8d",
+                    "has_schema": true,
+                    "doc_files": [
+                        "docs/output.md",
+                        "docs/usage.md"
+                    ],
+                    "components": {
+                        "modules": [
+                            "bowtie2_align",
+                            "bowtie2_build",
+                            "cooler_balance",
+                            "cooler_cload",
+                            "cooler_dump",
+                            "cooler_makebins",
+                            "cooler_zoomify",
+                            "custom_dumpsoftwareversions",
+                            "custom_getchromsizes",
+                            "fastqc"
+                        ],
+                        "subworkflows": []
+                    },
+                    "nextflow_version": "!>=22.10.1",
+                    "nf_core_version": null,
+                    "plugins": [],
+                    "co2footprint_files": null
+                },
+                {
+                    "tag_name": "1.3.0",
+                    "published_at": "2021-05-25T08:28:06Z",
+                    "tag_sha": "ac74763a91961ef7b274a651608c76be05be15e4",
+                    "has_schema": true,
+                    "doc_files": [
+                        "docs/output.md",
+                        "docs/usage.md"
+                    ],
+                    "nextflow_version": ">=20.04.0",
+                    "nf_core_version": null,
+                    "plugins": [],
+                    "co2footprint_files": null
+                },
+                {
+                    "tag_name": "1.2.2",
+                    "published_at": "2020-09-03T08:07:23Z",
+                    "tag_sha": "52e5f048a66541a4d33d4b721ff4a0a05ba1745e",
+                    "has_schema": true,
+                    "doc_files": [
+                        "docs/output.md",
+                        "docs/usage.md"
+                    ],
+                    "nextflow_version": ">=19.10.0",
+                    "nf_core_version": null,
+                    "plugins": [],
+                    "co2footprint_files": null
+                },
+                {
+                    "tag_name": "1.2.1",
+                    "published_at": "2020-07-09T13:37:53Z",
+                    "tag_sha": "ae2352c5b864a5e11d1220137d631a7c98b9ad14",
+                    "has_schema": false,
+                    "doc_files": [
+                        "docs/output.md",
+                        "docs/usage.md"
+                    ],
+                    "nextflow_version": ">=19.10.0",
+                    "nf_core_version": null,
+                    "plugins": [],
+                    "co2footprint_files": null
+                },
+                {
+                    "tag_name": "1.2.0",
+                    "published_at": "2020-07-09T06:54:37Z",
+                    "tag_sha": "b84069e1f2f1d51414341a992200c339cdce711b",
+                    "has_schema": false,
+                    "doc_files": [
+                        "docs/output.md",
+                        "docs/usage.md"
+                    ],
+                    "nextflow_version": ">=19.10.0",
+                    "nf_core_version": null,
+                    "plugins": [],
+                    "co2footprint_files": null
+                },
+                {
+                    "tag_name": "1.1.0",
+                    "published_at": "2019-10-23T12:19:03Z",
+                    "tag_sha": "481964d91cd3c4ab1d4b3afcba0f8a639911d97e",
+                    "has_schema": false,
+                    "doc_files": [
+                        "docs/output.md",
+                        "docs/usage.md"
+                    ],
+                    "nextflow_version": ">=19.04.0",
+                    "nf_core_version": null,
+                    "plugins": [],
+                    "co2footprint_files": null
+                },
+                {
+                    "tag_name": "1.0.0",
+                    "published_at": "2019-05-06T17:02:29Z",
+                    "tag_sha": "f7a827eeda4e5b8fd30f1724d1ae1f21ec65b3dd",
+                    "has_schema": false,
+                    "doc_files": [
+                        "docs/output.md",
+                        "docs/usage.md"
+                    ],
+                    "nextflow_version": ">=0.32.0",
+                    "nf_core_version": null,
+                    "plugins": [],
+                    "co2footprint_files": null
+                },
+                {
+                    "tag_name": "dev",
+                    "published_at": "2026-11-27T07:17:58Z",
+                    "tag_sha": "b98ef122a5c4dc4e1c25daf67255a956bc57d0c8",
+                    "has_schema": true,
+                    "doc_files": [
+                        "docs/output.md",
+                        "docs/usage.md"
+                    ],
+                    "components": {
+                        "modules": [
+                            "bowtie2_align",
+                            "bowtie2_build",
+                            "bwa_index",
+                            "bwa_mem",
+                            "calder2",
+                            "cooler_balance",
+                            "cooler_cload",
+                            "cooler_dump",
+                            "cooler_makebins",
+                            "cooler_zoomify",
+                            "fastqc",
+                            "macs3_callpeak",
+                            "multiqc",
+                            "pairix",
+                            "pairtools_dedup",
+                            "pairtools_merge",
+                            "pairtools_parse",
+                            "pairtools_restrict",
+                            "pairtools_select",
+                            "pairtools_sort",
+                            "pairtools_stats",
+                            "samtools_faidx",
+                            "samtools_flagstat",
+                            "samtools_index",
+                            "samtools_sort",
+                            "trimgalore"
+                        ],
+                        "subworkflows": [
+                            "utils_nextflow_pipeline",
+                            "utils_nfcore_pipeline",
+                            "utils_nfschema_plugin"
+                        ]
+                    },
+                    "nextflow_version": "!>=25.10.4",
+                    "nf_core_version": "4.2.2",
+                    "plugins": [
+                        "nf-schema@2.7.3"
+                    ],
                     "co2footprint_files": null
                 }
             ]
@@ -23805,9 +23967,9 @@
             "url": "https://api.github.com/repos/nf-core/hlatyping",
             "created_at": "2018-07-11T12:42:26Z",
             "updated_at": "2026-11-05T16:44:18Z",
-            "pushed_at": "2026-11-22T13:18:59Z",
+            "pushed_at": "2026-12-01T08:10:13Z",
             "homepage": "https://nf-co.re/hlatyping",
-            "size": 44373,
+            "size": 44379,
             "stargazers_count": 81,
             "watchers_count": 81,
             "language": "Nextflow",
@@ -24441,12 +24603,12 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/isoseq",
             "created_at": "2022-06-03T10:07:33Z",
-            "updated_at": "2026-10-08T09:30:10Z",
+            "updated_at": "2026-12-01T16:38:24Z",
             "pushed_at": "2026-11-11T13:41:27Z",
             "homepage": "https://nf-co.re/isoseq",
             "size": 7702,
-            "stargazers_count": 57,
-            "watchers_count": 57,
+            "stargazers_count": 58,
+            "watchers_count": 58,
             "language": "Nextflow",
             "has_issues": true,
             "has_projects": true,
@@ -24473,7 +24635,7 @@
             "visibility": "public",
             "forks": 22,
             "open_issues": 9,
-            "watchers": 57,
+            "watchers": 58,
             "default_branch": "master",
             "temp_clone_token": "",
             "allow_squash_merge": false,
@@ -26317,7 +26479,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/lsmquant",
             "created_at": "2024-05-15T12:29:25Z",
-            "updated_at": "2026-10-20T10:40:20Z",
+            "updated_at": "2026-11-28T13:10:57Z",
             "pushed_at": "2026-11-17T22:13:06Z",
             "homepage": "https://nf-co.re/lsmquant",
             "size": 3507,
@@ -26392,7 +26554,7 @@
                 }
             },
             "network_count": 4,
-            "subscribers_count": 169,
+            "subscribers_count": 166,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -26636,12 +26798,12 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/mag",
             "created_at": "2018-05-22T06:06:58Z",
-            "updated_at": "2026-11-19T20:57:33Z",
-            "pushed_at": "2026-11-24T17:40:27Z",
+            "updated_at": "2026-12-02T09:13:41Z",
+            "pushed_at": "2026-12-02T13:19:51Z",
             "homepage": "https://nf-co.re/mag",
-            "size": 54296,
-            "stargazers_count": 326,
-            "watchers_count": 326,
+            "size": 54496,
+            "stargazers_count": 327,
+            "watchers_count": 327,
             "language": "Nextflow",
             "has_issues": true,
             "has_projects": true,
@@ -26649,10 +26811,10 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": true,
-            "forks_count": 164,
+            "forks_count": 163,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 87,
+            "open_issues_count": 88,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -26669,9 +26831,9 @@
                 "nanopore-sequencing"
             ],
             "visibility": "public",
-            "forks": 164,
-            "open_issues": 87,
-            "watchers": 326,
+            "forks": 163,
+            "open_issues": 88,
+            "watchers": 327,
             "default_branch": "main",
             "temp_clone_token": "",
             "allow_squash_merge": false,
@@ -26712,7 +26874,7 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 164,
+            "network_count": 163,
             "subscribers_count": 156,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
@@ -29236,8 +29398,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-24T17:40:27Z",
-                    "tag_sha": "a1c1c10438e055c8fb7b614685d2d87928141fa5",
+                    "published_at": "2026-12-02T13:19:50Z",
+                    "tag_sha": "13eaebdc46be0b8d797258e67929a0b195511a9b",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -29352,10 +29514,10 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/magmap",
             "created_at": "2022-09-07T08:56:06Z",
-            "updated_at": "2026-11-24T16:57:26Z",
-            "pushed_at": "2026-11-25T19:45:44Z",
+            "updated_at": "2026-11-28T13:09:54Z",
+            "pushed_at": "2026-12-02T10:03:51Z",
             "homepage": "https://nf-co.re/magmap",
-            "size": 5548,
+            "size": 5478,
             "stargazers_count": 13,
             "watchers_count": 13,
             "language": "Nextflow",
@@ -29420,7 +29582,7 @@
                 }
             },
             "network_count": 7,
-            "subscribers_count": 162,
+            "subscribers_count": 159,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -29775,8 +29937,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-25T19:45:44Z",
-                    "tag_sha": "1d03c32e7a6e811ee5d2711d8766cca194374de0",
+                    "published_at": "2026-12-02T10:03:51Z",
+                    "tag_sha": "2119d9421aa512a68c0f632972e77efd9928b398",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -30429,10 +30591,10 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/meerpipe",
             "created_at": "2023-05-24T00:09:36Z",
-            "updated_at": "2026-11-12T05:11:00Z",
-            "pushed_at": "2026-11-25T05:21:55Z",
+            "updated_at": "2026-11-28T13:09:52Z",
+            "pushed_at": "2026-11-26T23:27:45Z",
             "homepage": "https://nf-co.re/meerpipe",
-            "size": 3245,
+            "size": 3268,
             "stargazers_count": 11,
             "watchers_count": 11,
             "language": "Nextflow",
@@ -30497,7 +30659,7 @@
                 }
             },
             "network_count": 5,
-            "subscribers_count": 172,
+            "subscribers_count": 170,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -30535,7 +30697,7 @@
                 },
                 {
                     "name": "emmacarli",
-                    "count": 99,
+                    "count": 102,
                     "avatar_url": "https://avatars.githubusercontent.com/u/39613453?v=4"
                 },
                 {
@@ -30550,7 +30712,7 @@
                 }
             ],
             "released_after_tools": false,
-            "head_sha": "977f72f50b7f3edb712c6a600537c8c9bac90dcc",
+            "head_sha": "8091d5fb633aef3ed3ac54d5c39b85f6aea4d0b9",
             "last_release_is_head": false,
             "last_release_vs_default_compare_url": "",
             "commits_to_dev": 30,
@@ -30572,8 +30734,8 @@
             "releases": [
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-24T01:03:06Z",
-                    "tag_sha": "977f72f50b7f3edb712c6a600537c8c9bac90dcc",
+                    "published_at": "2026-11-26T23:27:44Z",
+                    "tag_sha": "8091d5fb633aef3ed3ac54d5c39b85f6aea4d0b9",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -30607,9 +30769,9 @@
             "url": "https://api.github.com/repos/nf-core/metaboigniter",
             "created_at": "2020-03-26T14:38:21Z",
             "updated_at": "2026-10-12T15:40:49Z",
-            "pushed_at": "2026-11-24T08:14:59Z",
+            "pushed_at": "2026-12-01T12:31:09Z",
             "homepage": "https://nf-co.re/metaboigniter",
-            "size": 49040,
+            "size": 49078,
             "stargazers_count": 24,
             "watchers_count": 24,
             "language": "Nextflow",
@@ -30622,7 +30784,7 @@
             "forks_count": 19,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 21,
+            "open_issues_count": 11,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -30638,7 +30800,7 @@
             ],
             "visibility": "public",
             "forks": 19,
-            "open_issues": 21,
+            "open_issues": 11,
             "watchers": 24,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -30834,8 +30996,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-24T08:14:58Z",
-                    "tag_sha": "f558a23a081a60ab0c44221b615a6c6891ae2be1",
+                    "published_at": "2026-12-01T12:31:09Z",
+                    "tag_sha": "216a2f02f3dbee1ec0343a169085227f1609ba9f",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -31813,7 +31975,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/methylarray",
             "created_at": "2024-08-29T12:05:47Z",
-            "updated_at": "2026-10-16T16:44:02Z",
+            "updated_at": "2026-11-28T13:10:35Z",
             "pushed_at": "2026-11-11T13:41:52Z",
             "homepage": "https://nf-co.re/methylarray/",
             "size": 29889,
@@ -31881,7 +32043,7 @@
                 }
             },
             "network_count": 6,
-            "subscribers_count": 168,
+            "subscribers_count": 165,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -31984,7 +32146,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/methylong",
             "created_at": "2025-01-08T10:38:36Z",
-            "updated_at": "2026-10-16T03:41:18Z",
+            "updated_at": "2026-11-28T13:10:59Z",
             "pushed_at": "2026-11-23T10:55:55Z",
             "homepage": "https://nf-co.re/methylong",
             "size": 238110,
@@ -31997,7 +32159,7 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 10,
+            "forks_count": 11,
             "archived": false,
             "disabled": false,
             "open_issues_count": 12,
@@ -32014,7 +32176,7 @@
                 "pacbio"
             ],
             "visibility": "public",
-            "forks": 10,
+            "forks": 11,
             "open_issues": 12,
             "watchers": 25,
             "default_branch": "master",
@@ -32057,8 +32219,8 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 10,
-            "subscribers_count": 171,
+            "network_count": 11,
+            "subscribers_count": 168,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -32292,9 +32454,9 @@
             "url": "https://api.github.com/repos/nf-core/methylseq",
             "created_at": "2018-03-12T15:46:42Z",
             "updated_at": "2026-10-22T11:02:40Z",
-            "pushed_at": "2026-11-25T21:54:28Z",
+            "pushed_at": "2026-12-01T23:28:13Z",
             "homepage": "https://nf-co.re/methylseq",
-            "size": 29181,
+            "size": 29935,
             "stargazers_count": 201,
             "watchers_count": 201,
             "language": "Nextflow",
@@ -32394,7 +32556,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 6,
+            "open_pr_count": 8,
             "repository_url": "https://github.com/nf-core/methylseq",
             "contributors": [
                 {
@@ -33315,8 +33477,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-25T21:54:28Z",
-                    "tag_sha": "a99e4681d3ed598b47aee53c5e11aac93d4810aa",
+                    "published_at": "2026-12-01T23:09:40Z",
+                    "tag_sha": "14ff59a8422f6f15d73658a18957dabc2ffc4190",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -33342,13 +33504,17 @@
                             "cat_fastq",
                             "fastqc",
                             "fgumi_dedup",
+                            "fgumi_extract",
+                            "fgumi_fastq",
                             "fgumi_runall",
                             "fgumi_sort",
+                            "fgumi_zipper",
                             "gunzip",
                             "methurator_gtestimator",
                             "methurator_plot",
                             "methyldackel_extract",
                             "methyldackel_mbias",
+                            "methylsieve",
                             "multiqc",
                             "parabricks_fq2bam",
                             "parabricks_fq2bammeth",
@@ -33367,6 +33533,7 @@
                             "rastair2_call",
                             "rastair2_mbias",
                             "riker_multi",
+                            "samtools_collate",
                             "samtools_dict",
                             "samtools_faidx",
                             "samtools_flagstat",
@@ -33426,7 +33593,7 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": true,
-            "forks_count": 36,
+            "forks_count": 37,
             "archived": false,
             "disabled": false,
             "open_issues_count": 13,
@@ -33444,7 +33611,7 @@
                 "peptides"
             ],
             "visibility": "public",
-            "forks": 36,
+            "forks": 37,
             "open_issues": 13,
             "watchers": 50,
             "default_branch": "master",
@@ -33487,7 +33654,7 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 36,
+            "network_count": 37,
             "subscribers_count": 92,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
@@ -34197,7 +34364,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/mitodetect",
             "created_at": "2025-02-11T12:52:12Z",
-            "updated_at": "2026-10-07T13:19:17Z",
+            "updated_at": "2026-11-28T13:10:52Z",
             "pushed_at": "2026-10-07T13:18:16Z",
             "homepage": "https://nf-co.re/mitodetect",
             "size": 206,
@@ -34265,7 +34432,7 @@
                 }
             },
             "network_count": 1,
-            "subscribers_count": 201,
+            "subscribers_count": 198,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -34547,9 +34714,9 @@
             "url": "https://api.github.com/repos/nf-core/moleculardynamics",
             "created_at": "2025-08-04T14:39:00Z",
             "updated_at": "2026-11-03T08:43:51Z",
-            "pushed_at": "2026-11-23T11:22:58Z",
+            "pushed_at": "2026-11-27T14:21:29Z",
             "homepage": "",
-            "size": 7819,
+            "size": 7874,
             "stargazers_count": 3,
             "watchers_count": 3,
             "language": "Nextflow",
@@ -34641,12 +34808,12 @@
             "contributors": [
                 {
                     "name": "sarata00",
-                    "count": 84,
+                    "count": 87,
                     "avatar_url": "https://avatars.githubusercontent.com/u/118468090?v=4"
                 }
             ],
             "released_after_tools": false,
-            "head_sha": "52bf6137093f25d655e036660fcbc0f65a3f4ad7",
+            "head_sha": "a10294901c3f87ded7229c1c7656e27e6ccc39c9",
             "last_release_is_head": false,
             "last_release_vs_default_compare_url": "",
             "commits_to_dev": 30,
@@ -34672,8 +34839,8 @@
             "releases": [
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-18T13:32:12Z",
-                    "tag_sha": "52bf6137093f25d655e036660fcbc0f65a3f4ad7",
+                    "published_at": "2026-11-26T11:32:27Z",
+                    "tag_sha": "a10294901c3f87ded7229c1c7656e27e6ccc39c9",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -37475,7 +37642,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/omicsgenetraitassociation",
             "created_at": "2023-04-21T21:36:16Z",
-            "updated_at": "2026-11-18T22:04:18Z",
+            "updated_at": "2026-11-28T13:10:28Z",
             "pushed_at": "2026-10-07T13:08:26Z",
             "homepage": "https://nf-co.re/omicsgenetraitassociation",
             "size": 3054,
@@ -37543,7 +37710,7 @@
                 }
             },
             "network_count": 5,
-            "subscribers_count": 179,
+            "subscribers_count": 178,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -37639,12 +37806,12 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/oncoanalyser",
             "created_at": "2022-12-22T05:01:49Z",
-            "updated_at": "2026-11-09T16:57:42Z",
-            "pushed_at": "2026-11-25T12:32:09Z",
+            "updated_at": "2026-11-30T04:53:16Z",
+            "pushed_at": "2026-12-02T05:30:32Z",
             "homepage": "https://nf-co.re/oncoanalyser",
-            "size": 8886,
-            "stargazers_count": 129,
-            "watchers_count": 129,
+            "size": 8972,
+            "stargazers_count": 130,
+            "watchers_count": 130,
             "language": "Nextflow",
             "has_issues": true,
             "has_projects": true,
@@ -37679,7 +37846,7 @@
             "visibility": "public",
             "forks": 48,
             "open_issues": 23,
-            "watchers": 129,
+            "watchers": 130,
             "default_branch": "master",
             "temp_clone_token": "",
             "allow_squash_merge": true,
@@ -37721,7 +37888,7 @@
                 }
             },
             "network_count": 48,
-            "subscribers_count": 162,
+            "subscribers_count": 161,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -38304,10 +38471,10 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/pacvar",
             "created_at": "2024-09-17T21:39:08Z",
-            "updated_at": "2026-10-20T18:52:17Z",
-            "pushed_at": "2026-11-24T21:22:42Z",
+            "updated_at": "2026-11-28T13:10:50Z",
+            "pushed_at": "2026-11-29T21:33:20Z",
             "homepage": "https://nf-co.re/pacvar",
-            "size": 511752,
+            "size": 511731,
             "stargazers_count": 16,
             "watchers_count": 16,
             "language": "Nextflow",
@@ -38320,7 +38487,7 @@
             "forks_count": 13,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 13,
+            "open_issues_count": 12,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -38336,7 +38503,7 @@
             ],
             "visibility": "public",
             "forks": 13,
-            "open_issues": 13,
+            "open_issues": 12,
             "watchers": 16,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -38379,7 +38546,7 @@
                 }
             },
             "network_count": 13,
-            "subscribers_count": 168,
+            "subscribers_count": 165,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -38409,7 +38576,7 @@
             "dev_uses_ruleset": true,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 5,
+            "open_pr_count": 4,
             "repository_url": "https://github.com/nf-core/pacvar",
             "contributors": [
                 {
@@ -38470,7 +38637,7 @@
             "master_uses_params_block": false,
             "master_has_pr_comment_workflow": true,
             "dev_nextflow_config_plugins": [
-                "nf-schema@2.5.1"
+                "nf-schema@2.7.3"
             ],
             "dev_nextflow_config_manifest": {
                 "defaultBranch": "master",
@@ -38623,8 +38790,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-24T21:22:41Z",
-                    "tag_sha": "1d403cfd55749add5581ff8df903e961547e8f3f",
+                    "published_at": "2026-11-29T21:33:19Z",
+                    "tag_sha": "27eee2293f79e867a9efec98667e4293a9f7c213",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -38672,7 +38839,7 @@
                         ]
                     },
                     "nextflow_version": "!>=25.10.4",
-                    "nf_core_version": "4.1.0",
+                    "nf_core_version": "4.2.2",
                     "plugins": [
                         "nf-schema@2.5.1"
                     ],
@@ -38690,7 +38857,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/pairgenomealign",
             "created_at": "2024-05-24T01:40:57Z",
-            "updated_at": "2026-10-28T09:09:03Z",
+            "updated_at": "2026-11-28T13:10:32Z",
             "pushed_at": "2026-11-16T13:08:23Z",
             "homepage": "https://nf-co.re/pairgenomealign",
             "size": 5142,
@@ -38766,7 +38933,7 @@
                 }
             },
             "network_count": 6,
-            "subscribers_count": 159,
+            "subscribers_count": 157,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -40093,9 +40260,9 @@
             "url": "https://api.github.com/repos/nf-core/pathogenepidemiology",
             "created_at": "2026-07-27T12:24:10Z",
             "updated_at": "2026-11-09T10:08:33Z",
-            "pushed_at": "2026-11-25T15:33:52Z",
+            "pushed_at": "2026-12-02T13:51:12Z",
             "homepage": "https://nf-co.re/pathogenepidemiology",
-            "size": 50283,
+            "size": 50341,
             "stargazers_count": 4,
             "watchers_count": 4,
             "language": "Nextflow",
@@ -40108,7 +40275,7 @@
             "forks_count": 3,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 23,
+            "open_issues_count": 22,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -40117,7 +40284,7 @@
             "topics": [],
             "visibility": "public",
             "forks": 3,
-            "open_issues": 23,
+            "open_issues": 22,
             "watchers": 4,
             "default_branch": "dev",
             "temp_clone_token": "",
@@ -40187,12 +40354,12 @@
             "dev_uses_ruleset": true,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 1,
+            "open_pr_count": 0,
             "repository_url": "https://github.com/nf-core/pathogenepidemiology",
             "contributors": [
                 {
                     "name": "BilalsGituation",
-                    "count": 77,
+                    "count": 81,
                     "avatar_url": "https://avatars.githubusercontent.com/u/99472412?v=4"
                 },
                 {
@@ -40232,7 +40399,7 @@
                 }
             ],
             "released_after_tools": false,
-            "head_sha": "ebb3ce46a0bbb86f7e18103a7b87ce41f7e4f9c6",
+            "head_sha": "aeaf7f39ca839f9a33e1f68da53931ae96c9d73e",
             "last_release_is_head": false,
             "last_release_vs_default_compare_url": "",
             "commits_to_dev": 30,
@@ -40259,8 +40426,8 @@
             "releases": [
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-25T15:33:49Z",
-                    "tag_sha": "ebb3ce46a0bbb86f7e18103a7b87ce41f7e4f9c6",
+                    "published_at": "2026-12-02T13:51:09Z",
+                    "tag_sha": "aeaf7f39ca839f9a33e1f68da53931ae96c9d73e",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -40337,7 +40504,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/pathogensurveillance",
             "created_at": "2023-01-12T17:57:12Z",
-            "updated_at": "2026-11-22T22:06:45Z",
+            "updated_at": "2026-11-28T13:09:37Z",
             "pushed_at": "2026-11-17T21:16:45Z",
             "homepage": "https://nf-co.re/pathogensurveillance",
             "size": 298991,
@@ -40408,7 +40575,7 @@
                 }
             },
             "network_count": 7,
-            "subscribers_count": 165,
+            "subscribers_count": 163,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -40926,7 +41093,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/phaseimpute",
             "created_at": "2023-07-12T14:41:51Z",
-            "updated_at": "2026-10-10T06:59:08Z",
+            "updated_at": "2026-11-28T13:09:44Z",
             "pushed_at": "2026-11-24T15:46:42Z",
             "homepage": "https://nf-co.re/phaseimpute",
             "size": 21584,
@@ -40939,7 +41106,7 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 23,
+            "forks_count": 22,
             "archived": false,
             "disabled": false,
             "open_issues_count": 12,
@@ -40956,7 +41123,7 @@
                 "phasing"
             ],
             "visibility": "public",
-            "forks": 23,
+            "forks": 22,
             "open_issues": 12,
             "watchers": 36,
             "default_branch": "main",
@@ -40999,8 +41166,8 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 23,
-            "subscribers_count": 159,
+            "network_count": 22,
+            "subscribers_count": 156,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -41322,10 +41489,10 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/phyloplace",
             "created_at": "2022-08-12T07:24:52Z",
-            "updated_at": "2026-10-29T13:26:25Z",
-            "pushed_at": "2026-11-25T19:25:37Z",
+            "updated_at": "2026-11-27T09:45:26Z",
+            "pushed_at": "2026-11-26T21:52:34Z",
             "homepage": "https://nf-co.re/phyloplace",
-            "size": 4618,
+            "size": 4715,
             "stargazers_count": 13,
             "watchers_count": 13,
             "language": "Nextflow",
@@ -41338,7 +41505,7 @@
             "forks_count": 4,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 1,
+            "open_issues_count": 0,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -41354,7 +41521,7 @@
             ],
             "visibility": "public",
             "forks": 4,
-            "open_issues": 1,
+            "open_issues": 0,
             "watchers": 13,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -41397,7 +41564,7 @@
                 }
             },
             "network_count": 4,
-            "subscribers_count": 156,
+            "subscribers_count": 154,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -41425,7 +41592,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 1,
+            "open_pr_count": 0,
             "repository_url": "https://github.com/nf-core/phyloplace",
             "contributors": [
                 {
@@ -41471,7 +41638,7 @@
             ],
             "dev_nextflow_config_manifest": {
                 "defaultBranch": "master",
-                "diagram": "docs/images/phyloplace_workflow.svg"
+                "diagram": "docs/images/phyloplace_workflow_light.svg"
             },
             "dev_uses_params_block": true,
             "dev_has_pr_comment_workflow": true,
@@ -41768,8 +41935,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-25T19:25:04Z",
-                    "tag_sha": "bb33e838c9072c973c03edeeb58217b56adece3a",
+                    "published_at": "2026-11-26T10:14:37Z",
+                    "tag_sha": "62e61f57ad5dda391b7706ecc2606df3a117abbc",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -41826,9 +41993,9 @@
             "url": "https://api.github.com/repos/nf-core/pixelator",
             "created_at": "2022-09-17T18:27:29Z",
             "updated_at": "2026-11-02T14:05:17Z",
-            "pushed_at": "2026-11-25T12:53:27Z",
+            "pushed_at": "2026-12-01T08:21:10Z",
             "homepage": "https://nf-co.re/pixelator",
-            "size": 7563,
+            "size": 7592,
             "stargazers_count": 15,
             "watchers_count": 15,
             "language": "Nextflow",
@@ -42686,9 +42853,9 @@
             "url": "https://api.github.com/repos/nf-core/plasmodiumdrugres",
             "created_at": "2025-01-17T19:30:44Z",
             "updated_at": "2026-11-22T15:20:07Z",
-            "pushed_at": "2026-11-11T13:41:55Z",
+            "pushed_at": "2026-12-02T02:44:13Z",
             "homepage": "https://nf-co.re/plasmodiumdrugres",
-            "size": 7494,
+            "size": 7517,
             "stargazers_count": 3,
             "watchers_count": 3,
             "language": "Nextflow",
@@ -42701,7 +42868,7 @@
             "forks_count": 3,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 29,
+            "open_issues_count": 27,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -42721,7 +42888,7 @@
             ],
             "visibility": "public",
             "forks": 3,
-            "open_issues": 29,
+            "open_issues": 27,
             "watchers": 3,
             "default_branch": "main",
             "temp_clone_token": "",
@@ -42794,7 +42961,7 @@
             "dev_uses_ruleset": true,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 7,
+            "open_pr_count": 5,
             "repository_url": "https://github.com/nf-core/plasmodiumdrugres",
             "contributors": [
                 {
@@ -42876,8 +43043,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-10-21T23:28:57Z",
-                    "tag_sha": "a7cecec819670f7ca9f11c47aac4efced94b5db5",
+                    "published_at": "2026-12-02T02:44:12Z",
+                    "tag_sha": "4a46266c435694672c854222946a1c4bddebf300",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -42910,7 +43077,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/proteinannotator",
             "created_at": "2025-03-12T17:00:07Z",
-            "updated_at": "2026-11-07T14:58:59Z",
+            "updated_at": "2026-11-28T13:10:55Z",
             "pushed_at": "2026-11-25T17:54:51Z",
             "homepage": "https://nf-co.re/proteinannotator",
             "size": 14079,
@@ -42981,7 +43148,7 @@
                 }
             },
             "network_count": 13,
-            "subscribers_count": 180,
+            "subscribers_count": 179,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -43265,7 +43432,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/proteinfamilies",
             "created_at": "2024-11-04T15:37:09Z",
-            "updated_at": "2026-10-08T09:00:34Z",
+            "updated_at": "2026-11-28T13:10:49Z",
             "pushed_at": "2026-11-12T10:41:05Z",
             "homepage": "https://nf-co.re/proteinfamilies",
             "size": 17417,
@@ -43336,7 +43503,7 @@
                 }
             },
             "network_count": 4,
-            "subscribers_count": 169,
+            "subscribers_count": 166,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -44059,7 +44226,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/proteinfold",
             "created_at": "2022-03-03T10:41:35Z",
-            "updated_at": "2026-11-02T06:31:25Z",
+            "updated_at": "2026-11-28T13:09:10Z",
             "pushed_at": "2026-11-17T21:19:44Z",
             "homepage": "https://nf-co.re/proteinfold",
             "size": 38831,
@@ -44135,7 +44302,7 @@
                 }
             },
             "network_count": 75,
-            "subscribers_count": 157,
+            "subscribers_count": 155,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -44908,7 +45075,7 @@
             "forks_count": 4,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 1,
+            "open_issues_count": 2,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -44921,7 +45088,7 @@
             ],
             "visibility": "public",
             "forks": 4,
-            "open_issues": 1,
+            "open_issues": 2,
             "watchers": 2,
             "default_branch": "main",
             "temp_clone_token": "",
@@ -45843,10 +46010,10 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/rangeland",
             "created_at": "2023-10-20T13:58:07Z",
-            "updated_at": "2026-10-27T18:31:50Z",
-            "pushed_at": "2026-11-11T13:42:14Z",
+            "updated_at": "2026-11-28T13:09:39Z",
+            "pushed_at": "2026-11-30T15:30:02Z",
             "homepage": "https://nf-co.re/rangeland",
-            "size": 5467,
+            "size": 5454,
             "stargazers_count": 11,
             "watchers_count": 11,
             "language": "Nextflow",
@@ -45918,7 +46085,7 @@
                 }
             },
             "network_count": 5,
-            "subscribers_count": 166,
+            "subscribers_count": 165,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -46013,8 +46180,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-08-26T14:21:55Z",
-                    "tag_sha": "42a1f13877fd5e5856d82ddbd0a3d393a0e8dd73",
+                    "published_at": "2026-11-30T15:30:02Z",
+                    "tag_sha": "1fa0c365c45ff426aa80dc13cd81ab2643f4c44f",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -46051,9 +46218,9 @@
             "url": "https://api.github.com/repos/nf-core/raredisease",
             "created_at": "2021-06-21T09:40:29Z",
             "updated_at": "2026-11-09T16:48:56Z",
-            "pushed_at": "2026-11-24T08:26:13Z",
+            "pushed_at": "2026-11-27T16:23:48Z",
             "homepage": "https://nf-co.re/raredisease",
-            "size": 205142,
+            "size": 204964,
             "stargazers_count": 127,
             "watchers_count": 127,
             "language": "Nextflow",
@@ -46063,10 +46230,10 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 72,
+            "forks_count": 73,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 19,
+            "open_issues_count": 18,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -46083,8 +46250,8 @@
                 "wgs"
             ],
             "visibility": "public",
-            "forks": 72,
-            "open_issues": 19,
+            "forks": 73,
+            "open_issues": 18,
             "watchers": 127,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -46126,7 +46293,7 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 72,
+            "network_count": 73,
             "subscribers_count": 155,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
@@ -46157,17 +46324,17 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 7,
+            "open_pr_count": 6,
             "repository_url": "https://github.com/nf-core/raredisease",
             "contributors": [
                 {
                     "name": "ramprasadn",
-                    "count": 2622,
+                    "count": 3230,
                     "avatar_url": "https://avatars.githubusercontent.com/u/20065894?v=4"
                 },
                 {
                     "name": "jemten",
-                    "count": 223,
+                    "count": 226,
                     "avatar_url": "https://avatars.githubusercontent.com/u/3168925?v=4"
                 },
                 {
@@ -46176,8 +46343,13 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/25568561?v=4"
                 },
                 {
+                    "name": "ieduba",
+                    "count": 156,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/75395041?v=4"
+                },
+                {
                     "name": "peterpru",
-                    "count": 73,
+                    "count": 97,
                     "avatar_url": "https://avatars.githubusercontent.com/u/57712924?v=4"
                 },
                 {
@@ -46201,14 +46373,19 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/15996641?v=4"
                 },
                 {
-                    "name": "ieduba",
-                    "count": 58,
-                    "avatar_url": "https://avatars.githubusercontent.com/u/75395041?v=4"
-                },
-                {
                     "name": "asp8200",
                     "count": 54,
                     "avatar_url": "https://avatars.githubusercontent.com/u/37172585?v=4"
+                },
+                {
+                    "name": "sofiademmou",
+                    "count": 49,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/97464042?v=4"
+                },
+                {
+                    "name": "emmadizdarevic",
+                    "count": 43,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/164479386?v=4"
                 },
                 {
                     "name": "ljmesi",
@@ -46221,19 +46398,14 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/67742838?v=4"
                 },
                 {
-                    "name": "sofiademmou",
-                    "count": 18,
-                    "avatar_url": "https://avatars.githubusercontent.com/u/97464042?v=4"
-                },
-                {
-                    "name": "emmadizdarevic",
-                    "count": 17,
-                    "avatar_url": "https://avatars.githubusercontent.com/u/164479386?v=4"
-                },
-                {
                     "name": "fa2k",
                     "count": 16,
                     "avatar_url": "https://avatars.githubusercontent.com/u/1238849?v=4"
+                },
+                {
+                    "name": "emmcauley",
+                    "count": 14,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/22733781?v=4"
                 },
                 {
                     "name": "ShimiraOleg",
@@ -46251,14 +46423,19 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/29628428?v=4"
                 },
                 {
-                    "name": "sysbiocoder",
-                    "count": 8,
-                    "avatar_url": "https://avatars.githubusercontent.com/u/23520416?v=4"
+                    "name": "dorotejavujinovic",
+                    "count": 12,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/66911549?v=4"
                 },
                 {
                     "name": "hrydbeck",
                     "count": 8,
                     "avatar_url": "https://avatars.githubusercontent.com/u/10243726?v=4"
+                },
+                {
+                    "name": "sysbiocoder",
+                    "count": 8,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/23520416?v=4"
                 },
                 {
                     "name": "evasterviga",
@@ -46271,14 +46448,19 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/52530259?v=4"
                 },
                 {
+                    "name": "alkc",
+                    "count": 5,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/13668555?v=4"
+                },
+                {
                     "name": "lmtani",
                     "count": 5,
                     "avatar_url": "https://avatars.githubusercontent.com/u/12699242?v=4"
                 },
                 {
-                    "name": "alkc",
+                    "name": "maxulysse",
                     "count": 5,
-                    "avatar_url": "https://avatars.githubusercontent.com/u/13668555?v=4"
+                    "avatar_url": "https://avatars.githubusercontent.com/u/1019628?v=4"
                 },
                 {
                     "name": "alexiandra97",
@@ -46296,9 +46478,24 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/6169021?v=4"
                 },
                 {
+                    "name": "ziltonvasconcelos",
+                    "count": 3,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/43608452?v=4"
+                },
+                {
                     "name": "adamrtalbot",
                     "count": 3,
                     "avatar_url": "https://avatars.githubusercontent.com/u/12817534?v=4"
+                },
+                {
+                    "name": "torbjorgen",
+                    "count": 3,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/33488148?v=4"
+                },
+                {
+                    "name": "ewels",
+                    "count": 2,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/465550?v=4"
                 },
                 {
                     "name": "raysloks",
@@ -46306,9 +46503,9 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/17090211?v=4"
                 },
                 {
-                    "name": "maxulysse",
+                    "name": "chenyangsu",
                     "count": 2,
-                    "avatar_url": "https://avatars.githubusercontent.com/u/1019628?v=4"
+                    "avatar_url": "https://avatars.githubusercontent.com/u/38952877?v=4"
                 },
                 {
                     "name": "EmelineFavreau",
@@ -46316,14 +46513,24 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/9661216?v=4"
                 },
                 {
+                    "name": "KasperStorck",
+                    "count": 1,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/163599318?v=4"
+                },
+                {
                     "name": "nvnieuwk",
                     "count": 1,
                     "avatar_url": "https://avatars.githubusercontent.com/u/101190534?v=4"
                 },
                 {
-                    "name": "ewels",
+                    "name": "apolitics",
                     "count": 1,
-                    "avatar_url": "https://avatars.githubusercontent.com/u/465550?v=4"
+                    "avatar_url": "https://avatars.githubusercontent.com/u/55941893?v=4"
+                },
+                {
+                    "name": "Copilot",
+                    "count": 1,
+                    "avatar_url": "https://avatars.githubusercontent.com/in/1143301?v=4"
                 },
                 {
                     "name": "KevinMenden",
@@ -46336,19 +46543,20 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/122866910?v=4"
                 }
             ],
-            "released_after_tools": false,
-            "head_sha": "b504e038ba5ac97f30558ae9f64df17e707a268a",
-            "last_release_is_head": false,
-            "last_release_vs_default_compare_url": "https://github.com/nf-core/raredisease/compare/b504e038ba5ac97f30558ae9f64df17e707a268a...83f2699d28bc957e1d3b875da3d96004a818c2c3",
+            "released_after_tools": true,
+            "head_sha": "4846681449c6ed809627f9849a4b23020cc0957d",
+            "last_release_is_head": true,
+            "last_release_vs_default_compare_url": "https://github.com/nf-core/raredisease/compare/4846681449c6ed809627f9849a4b23020cc0957d...4846681449c6ed809627f9849a4b23020cc0957d",
             "commits_to_dev": 30,
             "is_DSL2": true,
             "has_nf_test": true,
             "has_nf_test_dev": true,
             "master_nextflow_config_plugins": [
-                "nf-schema@2.5.1"
+                "nf-schema@2.7.3"
             ],
             "master_nextflow_config_manifest": {
-                "defaultBranch": "master"
+                "defaultBranch": "master",
+                "diagram": "docs/images/raredisease_metromap_light.png"
             },
             "master_uses_params_block": false,
             "master_has_pr_comment_workflow": true,
@@ -46362,6 +46570,150 @@
             "dev_uses_params_block": false,
             "dev_has_pr_comment_workflow": true,
             "releases": [
+                {
+                    "tag_name": "4.0.0",
+                    "published_at": "2026-11-27T14:36:25Z",
+                    "tag_sha": "4846681449c6ed809627f9849a4b23020cc0957d",
+                    "has_schema": true,
+                    "doc_files": [
+                        "docs/output.md",
+                        "docs/usage.md"
+                    ],
+                    "components": {
+                        "modules": [
+                            "bcftools_annotate",
+                            "bcftools_concat",
+                            "bcftools_filter",
+                            "bcftools_merge",
+                            "bcftools_norm",
+                            "bcftools_pluginsetgt",
+                            "bcftools_reheader",
+                            "bcftools_roh",
+                            "bcftools_sort",
+                            "bcftools_view",
+                            "bedtools_genomecov",
+                            "bedtools_slop",
+                            "bwa_index",
+                            "bwa_mem",
+                            "bwafastalign_index",
+                            "bwafastalign_mem",
+                            "bwamem2_index",
+                            "bwamem2_mem",
+                            "bwameme_index",
+                            "bwameme_mem",
+                            "cadd",
+                            "cat_cat",
+                            "cat_fastq",
+                            "chromograph",
+                            "cnvnator_cnvnator",
+                            "cnvnator_convert2vcf",
+                            "deepvariant_rundeepvariant",
+                            "ensemblvep_vep",
+                            "expansionhunter",
+                            "fastdup",
+                            "fastp",
+                            "fastqc",
+                            "gatk4_bedtointervallist",
+                            "gatk4_calculatecontamination",
+                            "gatk4_collectreadcounts",
+                            "gatk4_createsequencedictionary",
+                            "gatk4_denoisereadcounts",
+                            "gatk4_determinegermlinecontigploidy",
+                            "gatk4_filtermutectcalls",
+                            "gatk4_germlinecnvcaller",
+                            "gatk4_getpileupsummaries",
+                            "gatk4_intervallisttools",
+                            "gatk4_mergebamalignment",
+                            "gatk4_mergevcfs",
+                            "gatk4_mutect2",
+                            "gatk4_postprocessgermlinecnvcalls",
+                            "gatk4_printreads",
+                            "gatk4_revertsam",
+                            "gatk4_samtofastq",
+                            "gatk4_selectvariants",
+                            "gatk4_shiftfasta",
+                            "gatk4_splitintervals",
+                            "gatk4_variantfiltration",
+                            "gawk",
+                            "genmod_annotate",
+                            "genmod_compound",
+                            "genmod_models",
+                            "genmod_score",
+                            "gens_preparecovandbaf",
+                            "glnexus",
+                            "hisat2_build",
+                            "htslib_bgziptabix",
+                            "last_lastdb",
+                            "manta_germline",
+                            "mosdepth",
+                            "multiqc",
+                            "ngsbits_samplegender",
+                            "peddy",
+                            "picard_addorreplacereadgroups",
+                            "picard_collecthsmetrics",
+                            "picard_collectmultiplemetrics",
+                            "picard_collectwgsmetrics",
+                            "picard_liftovervcf",
+                            "picard_markduplicates",
+                            "picard_renamesampleinvcf",
+                            "picard_sortvcf",
+                            "rhocall_annotate",
+                            "rhocall_viz",
+                            "riker_multi",
+                            "saltshaker_call",
+                            "saltshaker_classify",
+                            "saltshaker_plot",
+                            "sambamba_depth",
+                            "samtools_collate",
+                            "samtools_faidx",
+                            "samtools_index",
+                            "samtools_merge",
+                            "samtools_sort",
+                            "samtools_stats",
+                            "samtools_view",
+                            "sentieon_bwaindex",
+                            "sentieon_bwamem",
+                            "sentieon_datametrics",
+                            "sentieon_dedup",
+                            "sentieon_dnamodelapply",
+                            "sentieon_dnascope",
+                            "sentieon_readwriter",
+                            "sentieon_wgsmetrics",
+                            "seqtk_sample",
+                            "smncopynumbercaller",
+                            "somalier_extract",
+                            "somalier_relate",
+                            "spring_decompress",
+                            "stranger",
+                            "svdb_merge",
+                            "svdb_query",
+                            "tabix_bgzip",
+                            "tabix_bgziptabix",
+                            "tabix_tabix",
+                            "tiddit_cov",
+                            "tiddit_sv",
+                            "ucsc_bedtobigbed",
+                            "ucsc_wigtobigwig",
+                            "untar",
+                            "upd",
+                            "vcf2cytosure",
+                            "vcfanno",
+                            "verifybamid_verifybamid2"
+                        ],
+                        "subworkflows": [
+                            "utils_nextflow_pipeline",
+                            "utils_nfcore_pipeline",
+                            "utils_nfschema_plugin",
+                            "vcf_extract_relate_somalier"
+                        ]
+                    },
+                    "nextflow_version": "!>=25.10.4",
+                    "nf_core_version": "4.2.2",
+                    "plugins": [
+                        "nf-schema@2.7.3"
+                    ],
+                    "co2footprint_files": null
+                },
                 {
                     "tag_name": "3.1.2",
                     "published_at": "2026-07-06T12:56:51Z",
@@ -48164,8 +48516,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-11T15:26:39Z",
-                    "tag_sha": "659334927edb30eb88da8a04f5ece8b37537627c",
+                    "published_at": "2026-11-27T16:23:48Z",
+                    "tag_sha": "094d1404d0397499f19aabd5c129c137ba8e707a",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -48302,7 +48654,7 @@
                     "nextflow_version": "!>=25.10.4",
                     "nf_core_version": "4.2.2",
                     "plugins": [
-                        "nf-schema@2.5.1"
+                        "nf-schema@2.7.3"
                     ],
                     "co2footprint_files": null
                 }
@@ -48492,7 +48844,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/readsimulator",
             "created_at": "2023-09-26T03:28:00Z",
-            "updated_at": "2026-10-13T17:27:31Z",
+            "updated_at": "2026-11-28T13:09:34Z",
             "pushed_at": "2026-10-07T13:16:45Z",
             "homepage": "https://nf-co.re/readsimulator",
             "size": 8046,
@@ -48560,7 +48912,7 @@
                 }
             },
             "network_count": 8,
-            "subscribers_count": 162,
+            "subscribers_count": 160,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -48737,7 +49089,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/references",
             "created_at": "2023-12-02T02:13:29Z",
-            "updated_at": "2026-11-06T16:42:14Z",
+            "updated_at": "2026-11-28T13:10:47Z",
             "pushed_at": "2026-11-21T00:04:11Z",
             "homepage": "https://nf-co.re/references",
             "size": 1841,
@@ -48809,7 +49161,7 @@
                 }
             },
             "network_count": 5,
-            "subscribers_count": 169,
+            "subscribers_count": 167,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -48986,7 +49338,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/reportho",
             "created_at": "2024-02-26T10:23:32Z",
-            "updated_at": "2026-10-09T04:49:56Z",
+            "updated_at": "2026-11-28T13:09:51Z",
             "pushed_at": "2026-11-17T21:14:26Z",
             "homepage": "https://nf-co.re/reportho",
             "size": 3356,
@@ -49056,7 +49408,7 @@
                 }
             },
             "network_count": 7,
-            "subscribers_count": 160,
+            "subscribers_count": 157,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -49278,9 +49630,9 @@
             "url": "https://api.github.com/repos/nf-core/ribomsqc",
             "created_at": "2025-02-25T15:26:16Z",
             "updated_at": "2026-11-05T12:59:10Z",
-            "pushed_at": "2026-11-25T14:11:07Z",
+            "pushed_at": "2026-12-02T09:16:17Z",
             "homepage": "https://nf-co.re/ribomsqc",
-            "size": 1057,
+            "size": 1062,
             "stargazers_count": 1,
             "watchers_count": 1,
             "language": "R",
@@ -49293,7 +49645,7 @@
             "forks_count": 3,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 2,
+            "open_issues_count": 3,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -49302,7 +49654,7 @@
             "topics": [],
             "visibility": "public",
             "forks": 3,
-            "open_issues": 2,
+            "open_issues": 3,
             "watchers": 1,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -49375,7 +49727,7 @@
             "dev_uses_ruleset": true,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 1,
+            "open_pr_count": 2,
             "repository_url": "https://github.com/nf-core/ribomsqc",
             "contributors": [
                 {
@@ -49394,10 +49746,10 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/6169021?v=4"
                 }
             ],
-            "released_after_tools": false,
+            "released_after_tools": true,
             "head_sha": "273033d208f878e73454d820bae3b5c7bd9b78b7",
-            "last_release_is_head": false,
-            "last_release_vs_default_compare_url": "https://github.com/nf-core/ribomsqc/compare/273033d208f878e73454d820bae3b5c7bd9b78b7...79916e8dea42d7d60b139607ca8eacfaf68e0e19",
+            "last_release_is_head": true,
+            "last_release_vs_default_compare_url": "https://github.com/nf-core/ribomsqc/compare/273033d208f878e73454d820bae3b5c7bd9b78b7...273033d208f878e73454d820bae3b5c7bd9b78b7",
             "commits_to_dev": 30,
             "is_DSL2": true,
             "has_nf_test": true,
@@ -49419,6 +49771,34 @@
             "dev_uses_params_block": false,
             "dev_has_pr_comment_workflow": true,
             "releases": [
+                {
+                    "tag_name": "1.1.0",
+                    "published_at": "2026-12-01T11:27:39Z",
+                    "tag_sha": "273033d208f878e73454d820bae3b5c7bd9b78b7",
+                    "has_schema": true,
+                    "doc_files": [
+                        "docs/output.md",
+                        "docs/usage.md",
+                        "docs/usage/adding_a_new_instrument.md"
+                    ],
+                    "components": {
+                        "modules": [
+                            "multiqc",
+                            "thermorawfileparser"
+                        ],
+                        "subworkflows": [
+                            "utils_nextflow_pipeline",
+                            "utils_nfcore_pipeline",
+                            "utils_nfschema_plugin"
+                        ]
+                    },
+                    "nextflow_version": "!>=25.10.4",
+                    "nf_core_version": "4.2.2",
+                    "plugins": [
+                        "nf-schema@2.7.3"
+                    ],
+                    "co2footprint_files": null
+                },
                 {
                     "tag_name": "1.0.0",
                     "published_at": "2026-03-13T08:34:01Z",
@@ -49448,8 +49828,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-25T14:02:33Z",
-                    "tag_sha": "a6d00d834550bfc4f8e7cd946f89caf98c1e4738",
+                    "published_at": "2026-12-02T09:16:16Z",
+                    "tag_sha": "c147e6ac7edf87a3407ed8c7257c0471721890c0",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -49486,10 +49866,10 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/riboseq",
             "created_at": "2023-10-18T00:45:36Z",
-            "updated_at": "2026-11-17T08:39:33Z",
-            "pushed_at": "2026-11-11T13:41:53Z",
+            "updated_at": "2026-11-28T23:30:49Z",
+            "pushed_at": "2026-12-02T12:36:14Z",
             "homepage": "https://nf-co.re/riboseq",
-            "size": 25076,
+            "size": 25408,
             "stargazers_count": 39,
             "watchers_count": 39,
             "language": "Nextflow",
@@ -49499,10 +49879,10 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 20,
+            "forks_count": 21,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 18,
+            "open_issues_count": 20,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -49510,8 +49890,8 @@
             "pull_request_creation_policy": "all",
             "topics": [],
             "visibility": "public",
-            "forks": 20,
-            "open_issues": 18,
+            "forks": 21,
+            "open_issues": 20,
             "watchers": 39,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -49553,8 +49933,8 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 20,
-            "subscribers_count": 158,
+            "network_count": 21,
+            "subscribers_count": 156,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -49583,7 +49963,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 5,
+            "open_pr_count": 6,
             "repository_url": "https://github.com/nf-core/riboseq",
             "contributors": [
                 {
@@ -50068,8 +50448,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-09-16T08:41:45Z",
-                    "tag_sha": "4b91e713fdfaa47d5ab30e3bbd46b96c871b0b37",
+                    "published_at": "2026-12-02T12:36:13Z",
+                    "tag_sha": "792bb3a4d5b09463f6415614a6f27de3b065d927",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -50551,9 +50931,9 @@
             "url": "https://api.github.com/repos/nf-core/rnafusion",
             "created_at": "2018-10-05T13:05:57Z",
             "updated_at": "2026-11-15T18:49:31Z",
-            "pushed_at": "2026-11-24T13:49:43Z",
+            "pushed_at": "2026-12-02T10:43:51Z",
             "homepage": "https://nf-co.re/rnafusion",
-            "size": 25029,
+            "size": 25102,
             "stargazers_count": 177,
             "watchers_count": 177,
             "language": "Nextflow",
@@ -50566,7 +50946,7 @@
             "forks_count": 128,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 8,
+            "open_issues_count": 7,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -50581,7 +50961,7 @@
             ],
             "visibility": "public",
             "forks": 128,
-            "open_issues": 8,
+            "open_issues": 7,
             "watchers": 177,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -50650,7 +51030,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 1,
+            "open_pr_count": 0,
             "repository_url": "https://github.com/nf-core/rnafusion",
             "contributors": [
                 {
@@ -51808,8 +52188,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-12T15:43:42Z",
-                    "tag_sha": "331a881b8d8028fe0ba00c005fcf9f6b80133864",
+                    "published_at": "2026-12-02T10:43:47Z",
+                    "tag_sha": "ff0f30777cfb61909694d8d977e7fb964e8acb1c",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -51851,6 +52231,7 @@
                             "samtools_index",
                             "samtools_sort",
                             "samtools_stats",
+                            "seqtk_sample",
                             "star_align",
                             "star_genomegenerate",
                             "starfusion_build",
@@ -51891,12 +52272,12 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/rnaseq",
             "created_at": "2018-03-29T13:10:58Z",
-            "updated_at": "2026-11-24T22:25:13Z",
-            "pushed_at": "2026-11-13T10:12:13Z",
+            "updated_at": "2026-12-01T08:01:04Z",
+            "pushed_at": "2026-12-02T11:56:35Z",
             "homepage": "https://nf-co.re/rnaseq",
-            "size": 92058,
-            "stargazers_count": 1411,
-            "watchers_count": 1411,
+            "size": 92179,
+            "stargazers_count": 1412,
+            "watchers_count": 1412,
             "language": "Nextflow",
             "has_issues": true,
             "has_projects": false,
@@ -51904,10 +52285,10 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 912,
+            "forks_count": 911,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 23,
+            "open_issues_count": 26,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -51918,9 +52299,9 @@
                 "rna-seq"
             ],
             "visibility": "public",
-            "forks": 912,
-            "open_issues": 23,
-            "watchers": 1411,
+            "forks": 911,
+            "open_issues": 26,
+            "watchers": 1412,
             "default_branch": "master",
             "temp_clone_token": "",
             "allow_squash_merge": false,
@@ -51963,7 +52344,7 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 912,
+            "network_count": 911,
             "subscribers_count": 156,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
@@ -51993,7 +52374,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 4,
+            "open_pr_count": 5,
             "repository_url": "https://github.com/nf-core/rnaseq",
             "contributors": [
                 {
@@ -55681,8 +56062,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-13T10:12:11Z",
-                    "tag_sha": "ad3143f8f84fc34ad8853d21d9e4e65e7c77c386",
+                    "published_at": "2026-12-01T23:20:29Z",
+                    "tag_sha": "b470b684af4a8510fd35f0734e4b6a89493ac472",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -55813,10 +56194,10 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/rnasplice",
             "created_at": "2022-08-22T14:25:09Z",
-            "updated_at": "2026-10-21T10:06:34Z",
-            "pushed_at": "2026-11-25T19:41:59Z",
+            "updated_at": "2026-11-30T09:34:20Z",
+            "pushed_at": "2026-12-02T13:39:13Z",
             "homepage": "https://nf-co.re/rnasplice",
-            "size": 171523,
+            "size": 179226,
             "stargazers_count": 70,
             "watchers_count": 70,
             "language": "Nextflow",
@@ -55826,10 +56207,10 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 45,
+            "forks_count": 46,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 10,
+            "open_issues_count": 13,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -55842,8 +56223,8 @@
                 "splicing"
             ],
             "visibility": "public",
-            "forks": 45,
-            "open_issues": 10,
+            "forks": 46,
+            "open_issues": 13,
             "watchers": 70,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -55885,8 +56266,8 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 45,
-            "subscribers_count": 150,
+            "network_count": 46,
+            "subscribers_count": 149,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -55916,12 +56297,12 @@
             "dev_uses_ruleset": true,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 3,
+            "open_pr_count": 6,
             "repository_url": "https://github.com/nf-core/rnasplice",
             "contributors": [
                 {
                     "name": "piplus2",
-                    "count": 500,
+                    "count": 506,
                     "avatar_url": "https://avatars.githubusercontent.com/u/26252284?v=4"
                 },
                 {
@@ -56015,10 +56396,10 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/246380909?v=4"
                 }
             ],
-            "released_after_tools": false,
-            "head_sha": "aceb47ab77cf0edfb290a44035328ed5b7eb0be8",
+            "released_after_tools": true,
+            "head_sha": "d21c89fbce8cfbc5d22ed0ca73c45ec3b2e1289b",
             "last_release_is_head": true,
-            "last_release_vs_default_compare_url": "https://github.com/nf-core/rnasplice/compare/aceb47ab77cf0edfb290a44035328ed5b7eb0be8...aceb47ab77cf0edfb290a44035328ed5b7eb0be8",
+            "last_release_vs_default_compare_url": "https://github.com/nf-core/rnasplice/compare/d21c89fbce8cfbc5d22ed0ca73c45ec3b2e1289b...d21c89fbce8cfbc5d22ed0ca73c45ec3b2e1289b",
             "commits_to_dev": 30,
             "is_DSL2": true,
             "has_nf_test": true,
@@ -56042,6 +56423,73 @@
             "dev_uses_params_block": true,
             "dev_has_pr_comment_workflow": true,
             "releases": [
+                {
+                    "tag_name": "2.0.1",
+                    "published_at": "2026-11-27T10:45:44Z",
+                    "tag_sha": "d21c89fbce8cfbc5d22ed0ca73c45ec3b2e1289b",
+                    "has_schema": true,
+                    "doc_files": [
+                        "docs/output.md",
+                        "docs/usage.md"
+                    ],
+                    "components": {
+                        "modules": [
+                            "bedtools_genomecov",
+                            "cat_fastq",
+                            "custom_dumpsoftwareversions",
+                            "custom_getchromsizes",
+                            "dexseq_count",
+                            "dexseq_dtu",
+                            "dexseq_exon",
+                            "dexseq_prepareannotation",
+                            "fastqc",
+                            "gffread",
+                            "gunzip",
+                            "leafcutter_clusterregtools",
+                            "misopy_index",
+                            "multiqc",
+                            "regtools_junctionsextract",
+                            "rmats_prep",
+                            "rsem_preparereference",
+                            "salmon_index",
+                            "salmon_quant",
+                            "samtools_faidx",
+                            "samtools_flagstat",
+                            "samtools_idxstats",
+                            "samtools_index",
+                            "samtools_sort",
+                            "samtools_stats",
+                            "star_align",
+                            "star_genomegenerate",
+                            "subread_featurecounts",
+                            "suppa_clusterevents",
+                            "suppa_diffsplice",
+                            "suppa_generateevents",
+                            "suppa_psiperevent",
+                            "suppa_psiperisoform",
+                            "trimgalore",
+                            "ucsc_bedclip",
+                            "ucsc_bedgraphtobigwig",
+                            "umitools_extract",
+                            "untar"
+                        ],
+                        "subworkflows": [
+                            "bam_sort_stats_samtools",
+                            "bam_stats_samtools",
+                            "bedgraph_bedclip_bedgraphtobigwig",
+                            "fastq_fastqc_umitools_trimgalore",
+                            "utils_nextflow_pipeline",
+                            "utils_nfcore_pipeline",
+                            "utils_nfschema_plugin"
+                        ]
+                    },
+                    "nextflow_version": "!>=26.04.0",
+                    "nf_core_version": "4.1.0",
+                    "plugins": [
+                        "nf-schema@2.7.2"
+                    ],
+                    "co2footprint_files": null
+                },
                 {
                     "tag_name": "2.0.0",
                     "published_at": "2026-10-20T10:12:07Z",
@@ -56336,8 +56784,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-25T19:41:58Z",
-                    "tag_sha": "95856136de489509195b59c3e12ff8c7d97e1e52",
+                    "published_at": "2026-12-01T22:51:56Z",
+                    "tag_sha": "f09a4d6e2e6c11506909b1a0cc4558ab602975fa",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -56347,12 +56795,14 @@
                         "modules": [
                             "bedtools_genomecov",
                             "cat_fastq",
+                            "csvtk_join",
                             "custom_getchromsizes",
+                            "custom_tx2gene",
                             "dexseq_count",
                             "dexseq_dtu",
                             "dexseq_exon",
                             "dexseq_prepareannotation",
-                            "ea-utils_gtf2bed",
+                            "edger_diffsplice",
                             "fastqc",
                             "fq_subsample",
                             "gffread",
@@ -56365,6 +56815,7 @@
                             "rmats_prep",
                             "rsem_preparereference",
                             "rseqc_inferexperiment",
+                            "rseqc_junctionsaturation",
                             "salmon_index",
                             "salmon_quant",
                             "samtools_faidx",
@@ -56374,15 +56825,18 @@
                             "samtools_sort",
                             "samtools_splitheader",
                             "samtools_stats",
+                            "seqkit_replace",
                             "star_align",
                             "star_genomegenerate",
                             "subread_featurecounts",
+                            "summarizedexperiment_summarizedexperiment",
                             "suppa_clusterevents",
                             "suppa_diffsplice",
                             "suppa_generateevents",
                             "suppa_psiperevent",
                             "suppa_psiperisoform",
                             "trimgalore",
+                            "tximeta_tximport",
                             "ucsc_bedclip",
                             "ucsc_bedgraphtobigwig",
                             "umitools_extract",
@@ -56392,8 +56846,10 @@
                             "bam_sort_stats_samtools",
                             "bam_stats_samtools",
                             "bedgraph_bedclip_bedgraphtobigwig",
+                            "fastq_align_star",
                             "fastq_fastqc_umitools_trimgalore",
-                            "fastq_subsample_fq_salmon"
+                            "fastq_subsample_fq_salmon",
+                            "quant_tximport_summarizedexperiment"
                         ]
                     },
                     "nextflow_version": "!>=26.04.0",
@@ -57552,7 +58008,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/sammyseq",
             "created_at": "2022-10-12T09:18:16Z",
-            "updated_at": "2026-11-18T22:04:16Z",
+            "updated_at": "2026-11-28T13:09:13Z",
             "pushed_at": "2026-11-11T13:42:13Z",
             "homepage": "https://nf-co.re/sammyseq",
             "size": 88892,
@@ -57631,7 +58087,7 @@
                 }
             },
             "network_count": 16,
-            "subscribers_count": 153,
+            "subscribers_count": 152,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -57823,9 +58279,9 @@
             "url": "https://api.github.com/repos/nf-core/sarek",
             "created_at": "2019-04-30T15:43:00Z",
             "updated_at": "2026-11-24T22:29:22Z",
-            "pushed_at": "2026-11-23T16:38:16Z",
+            "pushed_at": "2026-12-01T13:36:53Z",
             "homepage": "https://nf-co.re/sarek",
-            "size": 145159,
+            "size": 145161,
             "stargazers_count": 623,
             "watchers_count": 623,
             "language": "Nextflow",
@@ -57835,10 +58291,10 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 564,
+            "forks_count": 566,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 271,
+            "open_issues_count": 275,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -57858,8 +58314,8 @@
                 "whole-genome-sequencing"
             ],
             "visibility": "public",
-            "forks": 564,
-            "open_issues": 271,
+            "forks": 566,
+            "open_issues": 275,
             "watchers": 623,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -57903,7 +58359,7 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 564,
+            "network_count": 566,
             "subscribers_count": 136,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
@@ -62349,10 +62805,10 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/scdownstream",
             "created_at": "2024-06-11T06:38:31Z",
-            "updated_at": "2026-11-13T17:40:30Z",
-            "pushed_at": "2026-11-25T19:36:51Z",
+            "updated_at": "2026-11-28T13:10:01Z",
+            "pushed_at": "2026-12-02T11:16:56Z",
             "homepage": "https://nf-co.re/scdownstream",
-            "size": 10500,
+            "size": 10948,
             "stargazers_count": 118,
             "watchers_count": 118,
             "language": "Nextflow",
@@ -62362,10 +62818,10 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 71,
+            "forks_count": 73,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 12,
+            "open_issues_count": 9,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -62380,13 +62836,13 @@
                 "single-cell"
             ],
             "visibility": "public",
-            "forks": 71,
-            "open_issues": 12,
+            "forks": 73,
+            "open_issues": 9,
             "watchers": 118,
             "default_branch": "dev",
             "temp_clone_token": "",
             "allow_squash_merge": true,
-            "allow_merge_commit": false,
+            "allow_merge_commit": true,
             "allow_rebase_merge": false,
             "allow_auto_merge": true,
             "delete_branch_on_merge": false,
@@ -62423,8 +62879,8 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 71,
-            "subscribers_count": 165,
+            "network_count": 73,
+            "subscribers_count": 162,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -62459,7 +62915,7 @@
             "contributors": [
                 {
                     "name": "nictru",
-                    "count": 1349,
+                    "count": 1376,
                     "avatar_url": "https://avatars.githubusercontent.com/u/52698566?v=4"
                 },
                 {
@@ -62523,14 +62979,14 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/25846538?v=4"
                 },
                 {
+                    "name": "kroy3",
+                    "count": 4,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/68045396?v=4"
+                },
+                {
                     "name": "paulinefx-nuc",
                     "count": 3,
                     "avatar_url": "https://avatars.githubusercontent.com/u/176582522?v=4"
-                },
-                {
-                    "name": "kroy3",
-                    "count": 2,
-                    "avatar_url": "https://avatars.githubusercontent.com/u/68045396?v=4"
                 },
                 {
                     "name": "paulinefx",
@@ -62594,7 +63050,7 @@
                 }
             ],
             "released_after_tools": false,
-            "head_sha": "d45aaa114c8968f6a59d59c06c908c684b09e265",
+            "head_sha": "df0d555022ad3a5909d7a43e81addddb203b9cc0",
             "last_release_is_head": false,
             "last_release_vs_default_compare_url": "",
             "commits_to_dev": 30,
@@ -62609,7 +63065,7 @@
             "master_has_pr_comment_workflow": false,
             "dev_nextflow_config_plugins": [
                 "nf-schema@2.7.3",
-                "nf-anndata@0.5.4"
+                "nf-anndata@0.5.5"
             ],
             "dev_nextflow_config_manifest": {
                 "defaultBranch": "master",
@@ -62620,8 +63076,8 @@
             "releases": [
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-24T21:39:36Z",
-                    "tag_sha": "d45aaa114c8968f6a59d59c06c908c684b09e265",
+                    "published_at": "2026-12-01T20:00:39Z",
+                    "tag_sha": "df0d555022ad3a5909d7a43e81addddb203b9cc0",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -62636,10 +63092,13 @@
                             "doubletdetection",
                             "multiqc",
                             "quarto_notebook",
+                            "scanpy_filter",
+                            "scanpy_pca",
                             "scanpy_scrublet",
                             "scdblfinder",
                             "scvitools_scar",
                             "scvitools_solo",
+                            "soupx",
                             "untar"
                         ],
                         "subworkflows": [
@@ -63568,9 +64027,9 @@
             "url": "https://api.github.com/repos/nf-core/scrnaseq",
             "created_at": "2019-04-08T13:12:00Z",
             "updated_at": "2026-11-24T22:25:49Z",
-            "pushed_at": "2026-11-23T14:47:56Z",
+            "pushed_at": "2026-12-01T15:15:16Z",
             "homepage": "https://nf-co.re/scrnaseq",
-            "size": 46633,
+            "size": 46745,
             "stargazers_count": 366,
             "watchers_count": 366,
             "language": "Nextflow",
@@ -63580,10 +64039,10 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 234,
+            "forks_count": 235,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 61,
+            "open_issues_count": 55,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -63601,8 +64060,8 @@
                 "star-solo"
             ],
             "visibility": "public",
-            "forks": 234,
-            "open_issues": 61,
+            "forks": 235,
+            "open_issues": 55,
             "watchers": 366,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -63644,7 +64103,7 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 234,
+            "network_count": 235,
             "subscribers_count": 135,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
@@ -63673,7 +64132,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 8,
+            "open_pr_count": 7,
             "repository_url": "https://github.com/nf-core/scrnaseq",
             "contributors": [
                 {
@@ -64538,8 +64997,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-23T14:47:56Z",
-                    "tag_sha": "21d324fd6ed866f41e14aace2db6a64ac888a367",
+                    "published_at": "2026-12-01T15:15:16Z",
+                    "tag_sha": "55bb03934113e36e930d10f8e589cf50520c0ca7",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -64559,6 +65018,7 @@
                             "cellrangerarc_mkgtf",
                             "cellrangerarc_mkref",
                             "custom_gtffilter",
+                            "custom_mtx2h5ad",
                             "fastqc",
                             "gawk",
                             "gffread",
@@ -64600,7 +65060,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/seqinspector",
             "created_at": "2024-03-14T10:40:33Z",
-            "updated_at": "2026-10-28T15:11:08Z",
+            "updated_at": "2026-11-28T13:09:49Z",
             "pushed_at": "2026-11-24T22:03:07Z",
             "homepage": "https://nf-co.re/seqinspector",
             "size": 4253,
@@ -64671,7 +65131,7 @@
                 }
             },
             "network_count": 46,
-            "subscribers_count": 164,
+            "subscribers_count": 162,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -65148,9 +65608,9 @@
             "url": "https://api.github.com/repos/nf-core/seqsubmit",
             "created_at": "2025-10-06T19:15:11Z",
             "updated_at": "2026-10-15T08:47:05Z",
-            "pushed_at": "2026-11-18T17:43:31Z",
+            "pushed_at": "2026-12-01T10:49:43Z",
             "homepage": "https://nf-co.re/seqsubmit",
-            "size": 6831,
+            "size": 6887,
             "stargazers_count": 22,
             "watchers_count": 22,
             "language": "Nextflow",
@@ -66169,10 +66629,10 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/smrnaseq",
             "created_at": "2018-07-11T14:56:59Z",
-            "updated_at": "2026-11-24T20:15:43Z",
-            "pushed_at": "2026-11-24T20:29:11Z",
+            "updated_at": "2026-11-28T12:28:05Z",
+            "pushed_at": "2026-12-02T11:41:05Z",
             "homepage": "https://nf-co.re/smrnaseq",
-            "size": 10495,
+            "size": 10747,
             "stargazers_count": 104,
             "watchers_count": 104,
             "language": "Nextflow",
@@ -66185,7 +66645,7 @@
             "forks_count": 140,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 31,
+            "open_issues_count": 5,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -66197,7 +66657,7 @@
             ],
             "visibility": "public",
             "forks": 140,
-            "open_issues": 31,
+            "open_issues": 5,
             "watchers": 104,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -66267,7 +66727,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 15,
+            "open_pr_count": 2,
             "repository_url": "https://github.com/nf-core/smrnaseq",
             "contributors": [
                 {
@@ -66478,6 +66938,9 @@
             "master_uses_params_block": false,
             "master_has_pr_comment_workflow": true,
             "dev_nextflow_config_plugins": [
+                "nf-co2footprint@1.4.1",
+                "nf-core-utils@0.7.0",
+                "nf-prov@1.8.0",
                 "nf-schema@2.7.3"
             ],
             "dev_nextflow_config_manifest": {
@@ -66896,8 +67359,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-24T20:05:13Z",
-                    "tag_sha": "7375b116cc7fa4a8491f62b4f0fb65b85ccd72fa",
+                    "published_at": "2026-12-01T20:42:19Z",
+                    "tag_sha": "3a08f1d99e96e1a58a151576657cd1514cbdb0a6",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -66905,6 +67368,8 @@
                     ],
                     "components": {
                         "modules": [
+                            "bedtools_merge",
+                            "bedtools_sort",
                             "bioawk",
                             "blat",
                             "bowtie_align",
@@ -66941,13 +67406,10 @@
                             "bam_stats_mirna_mirtop",
                             "bam_stats_samtools",
                             "fastq_fastqc_umitools_fastp",
-                            "fastq_find_mirna_mirdeep2",
-                            "utils_nextflow_pipeline",
-                            "utils_nfcore_pipeline",
-                            "utils_nfschema_plugin"
+                            "fastq_find_mirna_mirdeep2"
                         ]
                     },
-                    "nextflow_version": "!>=26.04.0",
+                    "nextflow_version": "!>=26.10.0",
                     "nf_core_version": "4.2.2",
                     "plugins": [
                         "nf-schema@2.5.1"
@@ -67239,10 +67701,10 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/spatialaxe",
             "created_at": "2024-03-14T10:57:36Z",
-            "updated_at": "2026-10-16T16:45:48Z",
-            "pushed_at": "2026-11-25T16:32:40Z",
+            "updated_at": "2026-11-28T13:10:43Z",
+            "pushed_at": "2026-11-27T15:06:20Z",
             "homepage": "https://nf-co.re/spatialaxe",
-            "size": 36585,
+            "size": 36613,
             "stargazers_count": 46,
             "watchers_count": 46,
             "language": "Python",
@@ -67255,7 +67717,7 @@
             "forks_count": 28,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 65,
+            "open_issues_count": 63,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -67273,7 +67735,7 @@
             ],
             "visibility": "public",
             "forks": 28,
-            "open_issues": 65,
+            "open_issues": 63,
             "watchers": 46,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -67316,7 +67778,7 @@
                 }
             },
             "network_count": 28,
-            "subscribers_count": 169,
+            "subscribers_count": 166,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -67346,7 +67808,7 @@
             "dev_uses_ruleset": true,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 14,
+            "open_pr_count": 12,
             "repository_url": "https://github.com/nf-core/spatialaxe",
             "contributors": [
                 {
@@ -67407,7 +67869,7 @@
             "master_uses_params_block": false,
             "master_has_pr_comment_workflow": true,
             "dev_nextflow_config_plugins": [
-                "nf-schema@2.7.2"
+                "nf-schema@2.7.3"
             ],
             "dev_nextflow_config_manifest": {
                 "defaultBranch": "master",
@@ -67490,8 +67952,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-16T14:16:20Z",
-                    "tag_sha": "1165372676a5f58d02886338e3f0c06429372964",
+                    "published_at": "2026-11-27T15:06:19Z",
+                    "tag_sha": "be70cb12f8e9dd9aeba6f3e3be8dc4d7306a01ee",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -67518,7 +67980,7 @@
                         ]
                     },
                     "nextflow_version": "!>=26.04.6",
-                    "nf_core_version": "4.1.0",
+                    "nf_core_version": "4.2.2",
                     "plugins": [
                         "nf-schema@2.5.1"
                     ],
@@ -67537,9 +67999,9 @@
             "url": "https://api.github.com/repos/nf-core/spatialvi",
             "created_at": "2022-02-23T20:44:38Z",
             "updated_at": "2026-11-02T12:50:20Z",
-            "pushed_at": "2026-11-17T09:07:56Z",
+            "pushed_at": "2026-11-27T13:56:26Z",
             "homepage": "https://nf-co.re/spatialvi",
-            "size": 9368,
+            "size": 9397,
             "stargazers_count": 82,
             "watchers_count": 82,
             "language": "Nextflow",
@@ -67552,7 +68014,7 @@
             "forks_count": 41,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 11,
+            "open_issues_count": 10,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -67573,7 +68035,7 @@
             ],
             "visibility": "public",
             "forks": 41,
-            "open_issues": 11,
+            "open_issues": 10,
             "watchers": 82,
             "default_branch": "dev",
             "temp_clone_token": "",
@@ -67645,7 +68107,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 6,
+            "open_pr_count": 5,
             "repository_url": "https://github.com/nf-core/spatialvi",
             "contributors": [
                 {
@@ -68079,7 +68541,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/stableexpression",
             "created_at": "2024-12-20T23:22:55Z",
-            "updated_at": "2026-11-05T13:41:38Z",
+            "updated_at": "2026-11-28T13:11:07Z",
             "pushed_at": "2026-11-20T09:35:23Z",
             "homepage": "https://nf-co.re/stableexpression",
             "size": 25775,
@@ -68151,7 +68613,7 @@
                 }
             },
             "network_count": 4,
-            "subscribers_count": 180,
+            "subscribers_count": 177,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -68323,6 +68785,179 @@
             ]
         },
         {
+            "id": 1280484815,
+            "node_id": "R_kgDOTFKlzw",
+            "name": "stampseq",
+            "full_name": "nf-core/stampseq",
+            "private": false,
+            "description": "Bioinformatics pipeline for processing Ribo-STAMP single cell and bulk data.",
+            "fork": false,
+            "url": "https://api.github.com/repos/nf-core/stampseq",
+            "created_at": "2026-06-25T16:21:22Z",
+            "updated_at": "2026-11-27T20:23:39Z",
+            "pushed_at": "2026-11-27T16:23:56Z",
+            "homepage": "",
+            "size": 28482,
+            "stargazers_count": 0,
+            "watchers_count": 0,
+            "language": "Python",
+            "has_issues": true,
+            "has_projects": false,
+            "has_downloads": false,
+            "has_wiki": false,
+            "has_pages": false,
+            "has_discussions": false,
+            "forks_count": 0,
+            "archived": false,
+            "disabled": false,
+            "open_issues_count": 0,
+            "allow_forking": true,
+            "is_template": false,
+            "web_commit_signoff_required": false,
+            "has_pull_requests": true,
+            "pull_request_creation_policy": "all",
+            "topics": [],
+            "visibility": "public",
+            "forks": 0,
+            "open_issues": 0,
+            "watchers": 0,
+            "default_branch": "dev",
+            "temp_clone_token": "",
+            "allow_squash_merge": true,
+            "allow_merge_commit": true,
+            "allow_rebase_merge": true,
+            "allow_auto_merge": true,
+            "delete_branch_on_merge": true,
+            "allow_update_branch": true,
+            "use_squash_pr_title_as_default": false,
+            "squash_merge_commit_message": "COMMIT_MESSAGES",
+            "squash_merge_commit_title": "COMMIT_OR_PR_TITLE",
+            "merge_commit_message": "PR_TITLE",
+            "merge_commit_title": "MERGE_MESSAGE",
+            "custom_properties": {},
+            "security_and_analysis": {
+                "secret_scanning": {
+                    "status": "enabled"
+                },
+                "secret_scanning_push_protection": {
+                    "status": "enabled"
+                },
+                "dependabot_security_updates": {
+                    "status": "disabled"
+                },
+                "secret_scanning_non_provider_patterns": {
+                    "status": "disabled"
+                },
+                "secret_scanning_ai_detection": {
+                    "status": "disabled"
+                },
+                "secret_scanning_validity_checks": {
+                    "status": "disabled"
+                },
+                "secret_scanning_delegated_alert_dismissal": {
+                    "status": "disabled"
+                },
+                "secret_scanning_delegated_bypass": {
+                    "status": "disabled"
+                }
+            },
+            "network_count": 0,
+            "subscribers_count": 0,
+            "team_contributors_permission_push": true,
+            "team_contributors_permission_admin": false,
+            "team_core_permission_push": true,
+            "team_core_permission_admin": true,
+            "master_branch_exists": true,
+            "master_branch_protection_up_to_date": true,
+            "master_branch_protection_status_checks": [
+                "pre-commit",
+                "nf-core"
+            ],
+            "master_branch_protection_required_reviews": 2,
+            "master_branch_protection_require_codeowner_review": false,
+            "master_branch_protection_require_non_stale_review": false,
+            "master_branch_protection_enforce_admins": -1,
+            "master_uses_ruleset": true,
+            "main_branch_exists": false,
+            "dev_branch_exists": true,
+            "dev_branch_protection_up_to_date": true,
+            "dev_branch_protection_status_checks": -1,
+            "dev_branch_protection_required_reviews": -1,
+            "dev_branch_protection_require_codeowner_review": -1,
+            "dev_branch_protection_require_non_stale_review": -1,
+            "dev_branch_protection_enforce_admins": -1,
+            "dev_uses_ruleset": true,
+            "TEMPLATE_branch_exists": true,
+            "has_required_topics": true,
+            "open_pr_count": 0,
+            "repository_url": "https://github.com/nf-core/stampseq",
+            "contributors": [
+                {
+                    "name": "Aravind-sunda",
+                    "count": 89,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/51376700?v=4"
+                },
+                {
+                    "name": "lhmaniero",
+                    "count": 14,
+                    "avatar_url": "https://avatars.githubusercontent.com/u/89740957?v=4"
+                }
+            ],
+            "released_after_tools": false,
+            "head_sha": "2a26d490a1aeafa6c4f3eed5f75a4f6ef4c34ea2",
+            "last_release_is_head": false,
+            "last_release_vs_default_compare_url": "",
+            "commits_to_dev": 30,
+            "is_DSL2": true,
+            "has_nf_test": true,
+            "has_nf_test_dev": true,
+            "master_nextflow_config_plugins": [
+                "nf-schema@2.5.1"
+            ],
+            "master_nextflow_config_manifest": {
+                "defaultBranch": "master"
+            },
+            "master_uses_params_block": false,
+            "master_has_pr_comment_workflow": false,
+            "dev_nextflow_config_plugins": [
+                "nf-schema@2.6.0"
+            ],
+            "dev_nextflow_config_manifest": {
+                "defaultBranch": "master"
+            },
+            "dev_uses_params_block": false,
+            "dev_has_pr_comment_workflow": true,
+            "releases": [
+                {
+                    "tag_name": "dev",
+                    "published_at": "2026-11-27T16:23:55Z",
+                    "tag_sha": "2a26d490a1aeafa6c4f3eed5f75a4f6ef4c34ea2",
+                    "has_schema": true,
+                    "doc_files": [
+                        "docs/output.md",
+                        "docs/usage.md"
+                    ],
+                    "components": {
+                        "modules": [
+                            "fastqc",
+                            "multiqc"
+                        ],
+                        "subworkflows": [
+                            "utils_nextflow_pipeline",
+                            "utils_nfcore_pipeline",
+                            "utils_nfschema_plugin"
+                        ]
+                    },
+                    "nextflow_version": "!>=25.10.4",
+                    "nf_core_version": "4.1.0",
+                    "plugins": [
+                        "nf-schema@2.5.1"
+                    ],
+                    "co2footprint_files": null
+                }
+            ]
+        },
+        {
             "id": 1281430729,
             "node_id": "R_kgDOTGEUyQ",
             "name": "taxmarker",
@@ -68333,9 +68968,9 @@
             "url": "https://api.github.com/repos/nf-core/taxmarker",
             "created_at": "2026-06-26T14:48:21Z",
             "updated_at": "2026-11-09T15:39:47Z",
-            "pushed_at": "2026-11-25T19:48:54Z",
+            "pushed_at": "2026-12-02T09:30:04Z",
             "homepage": "https://nf-co.re/taxmarker",
-            "size": 1928,
+            "size": 2070,
             "stargazers_count": 2,
             "watchers_count": 2,
             "language": "Nextflow",
@@ -68345,10 +68980,10 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 3,
+            "forks_count": 4,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 13,
+            "open_issues_count": 20,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -68363,10 +68998,10 @@
                 "taxonomy"
             ],
             "visibility": "public",
-            "forks": 3,
-            "open_issues": 13,
+            "forks": 4,
+            "open_issues": 20,
             "watchers": 2,
-            "default_branch": "dev",
+            "default_branch": "master",
             "temp_clone_token": "",
             "allow_squash_merge": true,
             "allow_merge_commit": true,
@@ -68406,7 +69041,7 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 3,
+            "network_count": 4,
             "subscribers_count": 0,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
@@ -68437,12 +69072,12 @@
             "dev_uses_ruleset": true,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 1,
+            "open_pr_count": 2,
             "repository_url": "https://github.com/nf-core/taxmarker",
             "contributors": [
                 {
                     "name": "erikrikarddaniel",
-                    "count": 264,
+                    "count": 291,
                     "avatar_url": "https://avatars.githubusercontent.com/u/1520576?v=4"
                 },
                 {
@@ -68466,22 +69101,22 @@
                     "avatar_url": "https://avatars.githubusercontent.com/u/6169021?v=4"
                 }
             ],
-            "released_after_tools": false,
-            "head_sha": "bed572b59f60ed8e7dd2ad052bc7edf3c143beb0",
+            "released_after_tools": true,
+            "head_sha": "42be0f1270376b2fa48eaea2c4bd1b687dc5716e",
             "last_release_is_head": false,
-            "last_release_vs_default_compare_url": "",
+            "last_release_vs_default_compare_url": "https://github.com/nf-core/taxmarker/compare/42be0f1270376b2fa48eaea2c4bd1b687dc5716e...0465f281344b18bcd364ddd83e122d292f5dd7c9",
             "commits_to_dev": 30,
             "is_DSL2": true,
             "has_nf_test": true,
             "has_nf_test_dev": true,
             "master_nextflow_config_plugins": [
-                "nf-schema@2.5.1"
+                "nf-schema@2.7.3"
             ],
             "master_nextflow_config_manifest": {
                 "defaultBranch": "master"
             },
-            "master_uses_params_block": false,
-            "master_has_pr_comment_workflow": false,
+            "master_uses_params_block": true,
+            "master_has_pr_comment_workflow": true,
             "dev_nextflow_config_plugins": [
                 "nf-schema@2.7.3"
             ],
@@ -68492,9 +69127,9 @@
             "dev_has_pr_comment_workflow": true,
             "releases": [
                 {
-                    "tag_name": "dev",
-                    "published_at": "2026-11-25T19:48:53Z",
-                    "tag_sha": "bed572b59f60ed8e7dd2ad052bc7edf3c143beb0",
+                    "tag_name": "1.0.0",
+                    "published_at": "2026-11-30T21:11:29Z",
+                    "tag_sha": "0465f281344b18bcd364ddd83e122d292f5dd7c9",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
@@ -68530,7 +69165,50 @@
                     "nextflow_version": "!>=26.04.0",
                     "nf_core_version": "4.2.2",
                     "plugins": [
-                        "nf-schema@2.5.1"
+                        "nf-schema@2.7.3"
+                    ],
+                    "co2footprint_files": null
+                },
+                {
+                    "tag_name": "dev",
+                    "published_at": "2026-12-02T09:30:03Z",
+                    "tag_sha": "fbc29df399e546114b81dd61ede7e2e131659d36",
+                    "has_schema": true,
+                    "doc_files": [
+                        "docs/output.md",
+                        "docs/usage.md",
+                        "docs/usage/aligning_sequences.md",
+                        "docs/usage/choosing_cluster_identity.md",
+                        "docs/usage/divided_tree_search.md",
+                        "docs/usage/profile_coverage.md",
+                        "docs/usage/weighted_clustering.md"
+                    ],
+                    "components": {
+                        "modules": [
+                            "emboss_seqret",
+                            "find_concatenate",
+                            "hmmer_eslalimask",
+                            "hmmer_eslreformat",
+                            "hmmer_hmmalign",
+                            "hmmer_hmmfetch",
+                            "mafft_align",
+                            "multiqc",
+                            "raxmlng_evaluate",
+                            "raxmlng_moose",
+                            "raxmlng_search",
+                            "seqkit_grep",
+                            "vsearch_cluster"
+                        ],
+                        "subworkflows": [
+                            "utils_nextflow_pipeline",
+                            "utils_nfcore_pipeline",
+                            "utils_nfschema_plugin"
+                        ]
+                    },
+                    "nextflow_version": "!>=26.04.0",
+                    "nf_core_version": "4.2.2",
+                    "plugins": [
+                        "nf-schema@2.7.3"
                     ],
                     "co2footprint_files": null
                 }
@@ -68546,12 +69224,12 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/taxprofiler",
             "created_at": "2022-02-18T06:56:10Z",
-            "updated_at": "2026-11-10T16:03:56Z",
-            "pushed_at": "2026-11-19T11:12:47Z",
+            "updated_at": "2026-11-27T02:42:29Z",
+            "pushed_at": "2026-11-26T14:28:41Z",
             "homepage": "https://nf-co.re/taxprofiler",
-            "size": 31188,
-            "stargazers_count": 195,
-            "watchers_count": 195,
+            "size": 32476,
+            "stargazers_count": 197,
+            "watchers_count": 197,
             "language": "Nextflow",
             "has_issues": true,
             "has_projects": true,
@@ -68584,7 +69262,7 @@
             "visibility": "public",
             "forks": 68,
             "open_issues": 59,
-            "watchers": 195,
+            "watchers": 197,
             "default_branch": "main",
             "temp_clone_token": "",
             "allow_squash_merge": false,
@@ -70350,7 +71028,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/tbanalyzer",
             "created_at": "2024-05-06T15:00:51Z",
-            "updated_at": "2026-11-18T02:15:55Z",
+            "updated_at": "2026-11-28T13:09:59Z",
             "pushed_at": "2026-11-11T13:43:23Z",
             "homepage": "https://nf-co.re/tbanalyzer",
             "size": 16035,
@@ -70421,7 +71099,7 @@
                 }
             },
             "network_count": 2,
-            "subscribers_count": 163,
+            "subscribers_count": 161,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -71247,7 +71925,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/variantbenchmarking",
             "created_at": "2023-12-07T10:56:32Z",
-            "updated_at": "2026-11-05T06:14:25Z",
+            "updated_at": "2026-11-28T13:09:42Z",
             "pushed_at": "2026-11-12T10:07:02Z",
             "homepage": "https://nf-co.re/variantbenchmarking",
             "size": 24275,
@@ -71260,10 +71938,10 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 35,
+            "forks_count": 36,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 30,
+            "open_issues_count": 31,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -71276,8 +71954,8 @@
                 "variant-calling"
             ],
             "visibility": "public",
-            "forks": 35,
-            "open_issues": 30,
+            "forks": 36,
+            "open_issues": 31,
             "watchers": 54,
             "default_branch": "master",
             "temp_clone_token": "",
@@ -71319,8 +71997,8 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 35,
-            "subscribers_count": 159,
+            "network_count": 36,
+            "subscribers_count": 156,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -71348,7 +72026,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 3,
+            "open_pr_count": 4,
             "repository_url": "https://github.com/nf-core/variantbenchmarking",
             "contributors": [
                 {
@@ -72179,12 +72857,12 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/variantprioritization",
             "created_at": "2025-03-25T09:13:34Z",
-            "updated_at": "2026-10-07T10:13:20Z",
+            "updated_at": "2026-11-27T09:10:55Z",
             "pushed_at": "2026-11-11T13:42:23Z",
             "homepage": "https://nf-co.re/variantprioritization",
             "size": 7439,
-            "stargazers_count": 16,
-            "watchers_count": 16,
+            "stargazers_count": 17,
+            "watchers_count": 17,
             "language": "Nextflow",
             "has_issues": true,
             "has_projects": false,
@@ -72205,7 +72883,7 @@
             "visibility": "public",
             "forks": 11,
             "open_issues": 17,
-            "watchers": 16,
+            "watchers": 17,
             "default_branch": "main",
             "temp_clone_token": "",
             "allow_squash_merge": true,
@@ -72562,7 +73240,7 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/viralintegration",
             "created_at": "2022-04-01T19:30:55Z",
-            "updated_at": "2026-10-07T13:10:47Z",
+            "updated_at": "2026-11-28T13:11:37Z",
             "pushed_at": "2026-10-07T13:10:42Z",
             "homepage": "https://nf-co.re/viralintegration",
             "size": 3574,
@@ -72636,7 +73314,7 @@
                 }
             },
             "network_count": 11,
-            "subscribers_count": 156,
+            "subscribers_count": 155,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
             "team_core_permission_push": true,
@@ -74011,12 +74689,12 @@
             "fork": false,
             "url": "https://api.github.com/repos/nf-core/viralrecon",
             "created_at": "2020-03-30T11:14:12Z",
-            "updated_at": "2026-11-04T15:40:53Z",
-            "pushed_at": "2026-11-24T13:32:39Z",
+            "updated_at": "2026-12-01T09:41:49Z",
+            "pushed_at": "2026-11-30T16:10:24Z",
             "homepage": "https://nf-co.re/viralrecon",
-            "size": 16643,
-            "stargazers_count": 167,
-            "watchers_count": 167,
+            "size": 16553,
+            "stargazers_count": 168,
+            "watchers_count": 168,
             "language": "Nextflow",
             "has_issues": true,
             "has_projects": false,
@@ -74024,10 +74702,10 @@
             "has_wiki": false,
             "has_pages": false,
             "has_discussions": false,
-            "forks_count": 159,
+            "forks_count": 158,
             "archived": false,
             "disabled": false,
-            "open_issues_count": 72,
+            "open_issues_count": 70,
             "allow_forking": true,
             "is_template": false,
             "web_commit_signoff_required": false,
@@ -74051,9 +74729,9 @@
                 "virus"
             ],
             "visibility": "public",
-            "forks": 159,
-            "open_issues": 72,
-            "watchers": 167,
+            "forks": 158,
+            "open_issues": 70,
+            "watchers": 168,
             "default_branch": "master",
             "temp_clone_token": "",
             "allow_squash_merge": false,
@@ -74094,7 +74772,7 @@
                     "status": "disabled"
                 }
             },
-            "network_count": 159,
+            "network_count": 158,
             "subscribers_count": 110,
             "team_contributors_permission_push": true,
             "team_contributors_permission_admin": false,
@@ -74121,7 +74799,7 @@
             "dev_branch_protection_enforce_admins": false,
             "TEMPLATE_branch_exists": true,
             "has_required_topics": true,
-            "open_pr_count": 6,
+            "open_pr_count": 4,
             "repository_url": "https://github.com/nf-core/viralrecon",
             "contributors": [
                 {
@@ -74879,8 +75557,8 @@
                 },
                 {
                     "tag_name": "dev",
-                    "published_at": "2026-11-24T09:24:30Z",
-                    "tag_sha": "d8d4bc89561cd2c11a3ea2d9ba75c096a167b38d",
+                    "published_at": "2026-11-30T16:10:23Z",
+                    "tag_sha": "f88f5b1b97f593d9e89952a9add4fa1e07f05341",
                     "has_schema": true,
                     "doc_files": [
                         "docs/output.md",
